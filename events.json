@@ -1,244 +1,5 @@
 [
   {
-    "id": "merged-d989e2af8234",
-    "title": "3MU VVGS KLASSEKONSERT LØRDAG KL 16",
-    "date": "2026-11-28",
-    "time": "15:30",
-    "venue": "Vågsbygd Videregående skole",
-    "area": "Kristiansand",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "",
-    "url": "https://tikkio.com/events/67448-3mu-vvgs-klassekonsert",
-    "source": "Tikkio",
-    "sources": [
-      {
-        "name": "Tikkio",
-        "url": "https://tikkio.com/events/67448-3mu-vvgs-klassekonsert"
-      }
-    ]
-  },
-  {
-    "id": "merged-9b50e8135e78",
-    "title": "Besøk den historiske juletreutstillingen i Julebyen",
-    "date": "2026-11-28",
-    "time": "08:30",
-    "venue": "Rådhuskvartalet",
-    "area": "Kristiansand S",
-    "category": [
-      "culture"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Opplev den historiske juletreutstillingen i Rådhuskvartalet i Kristiansand. Utstillingen viser tidstypiske juletrepynting fra ulike tidsepoker og sosiale lag. Utstillingen er i regi av Vest Agder Museet, og står utstilt i Rådhuskvartalet i hele desember. Det er gratis inngang. Utstillingen står til 20. desember. Åpningstider: Lørdag og søndag kl. 12-18. Mandag, onsdag og fredag: kl. 08.30-15. Tirsdag og torsdag: kl. 08.30-21",
-    "url": "www.julebyenkristiansand.no",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "www.julebyenkristiansand.no"
-      }
-    ]
-  },
-  {
-    "id": "merged-2bb14bdcc721",
-    "title": "Christianssand Blues & Rock Club",
-    "date": "2026-11-28",
-    "time": "20:00",
-    "venue": "Teateret Biscenen",
-    "area": "Kristiansand S",
-    "category": [
-      "concert",
-      "festival",
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Endelig er de tilbake hos oss i CBRC Kjøp billetter her Lady T Band fra Skien har på kort tid markert seg som en kraft å regne med på den norske blues- og rockescenen. Med en energisk scenetilstedeværelse og en tydelig kjærlighet for publikummet sitt, leverer de konserter som både engasjerer og begeistrer. Her får du en solid dose bluesrock, krydret med egne låter og personlige tolkninger av kjente internasjonale artister. Lady T Band har siden oppstarten i 2019 spilt på bluesklubber og festivaler over hele landet – og høster gjennomgående sterke tilbakemeldinger for sine intense og underholdende liveopptredener. En musikalsk tidsreise det er verd å få med seg!! Bandet består av: Bjørn Nilsen/ gitar Emil Balomiri / bass Ivar Christensen/ trommer Egil Engen/ keys Tove Seiersten/ Vokal. Kjøp billetter her Konsertstart kl 20.00. Dørene åpnes kl 19.30",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1748608",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1748608"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-cc708a3fb803",
-    "title": "Fellesjulebord på Hartmanns brygge med SuperStars",
-    "date": "2026-11-28",
-    "time": "19:00",
-    "venue": "Hartmanns brygge",
-    "area": "Kristiansand S",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Julebord på Hartmanns Brygge Lørdag 28. november 2026 åpner vi dørene til en av sesongens mest stemningsfulle festkvelder på Hartmanns Brygge. Bandet Superstars tar scenen og sørger for dansegulv og god stemning fra første tone – med kjente hits som passer for alle. Kveldens festmeny Forrett: Serranoskinke med melon Julebuffet: Ribbe med medisterkaker, julepølse, rødkål, poteter og ribbesaus – og pinnekjøtt med rotmos, poteter og sjy Dessert: Riskrem med jordbærsaus, inkludert kaffe Aldersgrense: 20 år (alle rettigheter i baren) Vi tar kontakt med deg i forkant av arrangementet for å avklare eventuelle allergier og bestilling av drikkepakker.",
-    "url": "https://app.checkin.no/event/230140",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://app.checkin.no/event/230140"
-      }
-    ]
-  },
-  {
-    "id": "merged-c470360a1ec8",
-    "title": "HÅPP | dybwikdans | Lørdag 28. november kl. 14:00",
-    "date": "2026-11-28",
-    "time": "15:00",
-    "venue": "Elefantteateret",
-    "area": "Kristiansand",
-    "category": [
-      "family",
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Elefantteateret og huskompaniet dybwikdans inviterer til familiepremiere på forestillingen HÅPP . Vi gleder oss sånn til å dele det nye arbeidet med publikum i Stavanger! I denne nyskapte forestillingen inviterer kompaniet til undring og fysisk utforskning av hopp og håp, det blir tid til herlig samvær, ettertanke, rare hopp og vill dans. Et stort og fantastisk ensemble er klar til å spille denne forestillingen i Elefantteateret i hele november; hjertelig velkommen til store og små.",
-    "url": "https://elefantteateret.ticketco.events/no/nb/e/haapp__dybwikdans__loerdag_28_november_kl_1400",
-    "source": "TicketCo Norge",
-    "sources": [
-      {
-        "name": "TicketCo Norge",
-        "url": "https://elefantteateret.ticketco.events/no/nb/e/haapp__dybwikdans__loerdag_28_november_kl_1400"
-      }
-    ]
-  },
-  {
-    "id": "merged-896d9d34014c",
-    "title": "Jul på Samovarteateret",
-    "date": "2026-11-28",
-    "time": "15:00",
-    "venue": "Sør-Varanger kultursal",
-    "area": "Kristiansand",
-    "category": [
-      "family",
-      "show"
-    ],
-    "family": true,
-    "price": "",
-    "description": "Her i Sør-Varanger har vi mange forskjellige nisser. Julenissen og Ded Moroz passer på at alle barn er snille og kan sine julesanger, Juovlastállu sørger for at alle tar vare på naturen og fellesskapet, og så er det Fjøsnissen som ser til dyrestell og gårdsdrift. Er nissene fornøyd med deg kan du være trygg på at du får en god julefeiring og et godt nytt år. Dessverre ser vi stadig flere tegn til at nisser føler seg oversett og glemt i dagens julefeiring. Ferske tall viser at færre husstander setter ut julegrøt til nissen og mange melder om ugagn utført av Rampenisser. I år trenger vi din hjelp til å blidgjøre nissene slik at vi alle får en god jul. Bli med vår eminente nisseforsker Nelly K. Spiker som sammen med sine gode hjelpere tar på seg oppdraget med å blidgjøre nissene og redde julefeiringa i Sør-Varanger! Samovarteateret fortsetter tradisjonen med å invitere til julestemning i førjulstida. I år inviterer vi til en forestilling med både humor, spenning og masse julestemning for store og små. Kaffe og kaker er inkludert i billetten og dørene åpner ved oppstart. En produksjon av og med Samovarteateret. Varighet: I overkant av en time Anbefalt aldersgrense: Fra 6 år. (Foto: Julekort fra 1905 / Norsk Folkemuseum, Digtaltmuseum.no. Redigert av Samovarteateret.) Tilrettelegging : Vi strekker oss langt for at alle våre gjester skal få en fin opplevelse på teateret! Ta gjerne kontakt med oss på forhånd dersom du har behov for ekstra tilrettelegging. På den måten kan vi hjelpe deg best mulig. Kultursalen er tilrettelagt for hørselshemmede med Phonaksystem som kobles direkte på alle nyere høreapparat. Har du et høreapparat av eldre modell bes du ta kontakt slik at vi kan låne deg tilrettelagt utstyr. Lokalene er også tilrettelagt for rullestolbrukere og vi assisterer deg gjerne i heisen og med tilrettelagt plass i salen.",
-    "url": "https://samovarteateret.ticketco.events/no/sv/e/jul_paa_samovarteateret__matin",
-    "source": "TicketCo Norge",
-    "sources": [
-      {
-        "name": "TicketCo Norge",
-        "url": "https://samovarteateret.ticketco.events/no/sv/e/jul_paa_samovarteateret__matin"
-      }
-    ]
-  },
-  {
-    "id": "merged-e90714cde47b",
-    "title": "Kristiansand Julemarked",
-    "date": "2026-11-28",
-    "time": "12:00",
-    "venue": "Torvet",
-    "area": "Kristiansand S",
-    "category": [
-      "food"
-    ],
-    "family": false,
-    "price": "",
-    "description": "I desember omgjøres Torvet i Kristiansand sentrum til stort julemarked med salgsboder, isbane, lekeområde og curlingbane. Her finner du alt fra lokale utstillere og tilreisende \"juleboder\" som selger lokale håndverksprodukter, juleprodukter, verdens beste ost (!), lokale spesialiteter laget av lokale matprodusenter, mat fra spennende matboder. I Julebyens egen pølsebod får du kjøpt Julebyens julewurst spesial og ikke minst Julebyen 1/2 meter lange julepølse! Julemarkedet på Torvet i Kristiansand har åpent hver dag fra lørdag 28. november til og med tirsdag 22. desember fra kl. 12 - 18. ⛸️ Isbanen på Torvet har åpent hver dag fra kl. 9 - 22. Gratis å skøyte på isbanen. Husk hjelm! Julebyens Pølsebod har følgende åpningstider: Fra lørdag 28. november: hver helg lørdag - søndag kl. 12 - 18 Fra 14. desember til og med 22.desember: åpen alle dager lørdag - søndag kl. 12 - 19, mandag - fredag kl. 15 - 19",
-    "url": "www.julebyenkristiansand.no",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "www.julebyenkristiansand.no"
-      }
-    ]
-  },
-  {
-    "id": "merged-ca1d6fdcf5d7",
-    "title": "Maria Mena 2026",
-    "date": "2026-11-28",
-    "time": "19:00",
-    "venue": "Kilden teater og konserthus Konsertsalen",
-    "area": "Kristiansand",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Maria Mena feirer 40 år og 25 år som artist med stor Norgesturné i 2026 I 2026 er det duket for en dobbel feiring av en av Norges mest folkekjære artister. Maria Mena fyller 40 år og markerer samtidig 25 år som artist. Dette feires med en omfattende turné som tar henne gjennom hele Norge. Helt siden hun fikk platekontrakt i 2001 og slo gjennom med «My Lullaby» i 2002, har Maria Mena gitt publikum et unikt innblikk i hennes liv og hjerte. Gjennom ni kritikerroste studioalbum, inkludert suksesser som «Apparently Unaffected», «Cause and Effect», «Viktoria», og «And Then Came You», har Mena etablert seg som en låtskriver og formidler i særklasse. Maria lever, skriver og synger fra hjertet og evner å sette ord på tanker og følelser. Selv de som for mange føles tunge å bære og umulige å dele. Hennes talent har resultert i en imponerende hitparade som inkluderer sanger som «I Don't Wanna See You With Her», «Just Hold Me», «You're The Only One», «All This Time», «It Took Me By Surprise», «You Live And You Learn», «Not OK» og den tidløse klassikeren «Home For Christmas». Som artist er Mena kjent for sin dype ærlighet og sårbarhet. Hennes mot og kompromissløse tilnærming til kunsten, kombinert med hennes varme, empatiske og morsomme personlighet, gjør at musikken oppleves både ufiltrert og nyansert. Etter en pause i 2025, vil turneen i 2026 bli en mulighet til å oppleve Maria Menas helt unike formidlingsevne live igjen, og en feiring av hennes lange karriere og personlige reise. Konsertene vil spenne over hele hennes katalog, levert med den intimiteten og nærheten publikum elsker henne for. 2026 blir et meget innholdsrikt år for Maria. Hun skal blant annet turnére med anerkjente Amsterdam Sinfonietta med 13 konserter i Nederland i januar og det det skal spilles inn et live-album i Oslo konserthus i februar. \"Jeg gleder meg mer enn jeg klarer å uttrykke, pausen i 2025 har gjort meg enda mer klar over hvor heldig jeg er med jobb, kollegaer og publikum! Jeg er klar for å levere nære, såre, håpefulle og tidvis morsomme konserter igjen i 2026!\" Maria Mena",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1710138",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1710138"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-38a0f53908a6",
-    "title": "Superbandets Jul – Julesangskatten – Vol. 7",
-    "date": "2026-11-28",
-    "time": "13:00",
-    "venue": "Kilden teater og konserthus Multisalen",
-    "area": "Kristiansand S",
-    "category": [
-      "family",
-      "concert",
-      "show"
-    ],
-    "family": true,
-    "price": "",
-    "description": "Etter svært stor suksess med sine konserter og julekonserter i gjennom de siste 11 årene i Kilden teater og konserthus kommer Superbandet med gjester tilbake med en ny julekonsert fylt med allsang og godt humør. Et helt ellevilt musikalsk juleshow med låter fra barnesangbøkene, med sanger både barn og voksne barn kjenner godt. Medvirkende: Askil Holm, Stein Roger Sordal, Tommy Jacksonville og Bjarne Severinsen. Passer for barn fra 2 år",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1700749",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1700749"
-      }
-    ]
-  },
-  {
-    "id": "merged-34c8d4583339",
-    "title": "zvett klubbkollektiv // Vaktbua klubb",
-    "date": "2026-11-28",
-    "time": "19:00",
-    "venue": "Vaktbua",
-    "area": "Kristiansand S",
-    "category": [
-      "culture",
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Advarsel⚠️ Fare for god stemning! zvett er et klubbkollektiv bestående av BareTom, L-DaR og Ingemann. zvett skaper en unik atmosfære med sitt særegne preg på både lyd, lys og omgivelser på dansegulvet. Dette blir en kveld med god stemning og solide vibber fra start til slutt. Musikalsk vil du få servert organisk house, melodisk house og techno, progressiv house, techno, tech house og psykedelisk techno. Billetter: 20stk a 80kr på forhåndssalg, så 120kr på forhånd eller i døra. Forhåndssalg på nett stenger kl. 21.00. ID: 20+",
-    "url": "https://tikkio.com/events/66998",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://tikkio.com/events/66998"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
     "id": "merged-58363014e975",
     "title": "3MU VVGS KLASSEKONSERT SØNDAG KL 14",
     "date": "2026-11-29",
@@ -283,24 +44,25 @@
     ]
   },
   {
-    "id": "merged-264267a63e87",
-    "title": "Jul i Skumland - 1. søndag i advent ☃️",
+    "id": "merged-65c621e039bd",
+    "title": "Jul på Samovarteateret",
     "date": "2026-11-29",
-    "time": "09:00",
-    "venue": "Aquarama",
+    "time": "15:00",
+    "venue": "Sør-Varanger kultursal",
     "area": "Kristiansand",
     "category": [
-      "family"
+      "family",
+      "show"
     ],
-    "family": false,
+    "family": true,
     "price": "",
-    "description": "Endelig er adventstiden her! Vi inviterer små og store til årets første Jul i Skumland i Aquarama Bad. Bli med når Paradisbukta fylles med hvitt juleskum, julemusikk og herlig førjulsstemning. En magisk start på advent Vi sparker i gang adventstiden med snøfall innendørs! Flere ganger gjennom dagen fyller vi Paradisbukta med hvitt juleskum som gir følelsen av snø og vinterlek, midt i badelandet. Når ettermiddagen nærmer seg, demper vi belysningen og lar julemusikken skape en ekstra hyggelig atmosfære. Dagens program: ❄️ Snøfall i Paradisbukta: Kl. 12:15, 13:15, 14:15, 15:15, 16:15 og 17:15 Julemusikk: Kl. 12:00–18:00 ✨ Dempet belysning: Kl. 15:00–18:00 ‍ Ta med familien og start adventstiden med en annerledes juleopplevelse i Aquarama!",
-    "url": "https://aquarama.no",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
+    "description": "Her i Sør-Varanger har vi mange forskjellige nisser. Julenissen og Ded Moroz passer på at alle barn er snille og kan sine julesanger, Juovlastállu sørger for at alle tar vare på naturen og fellesskapet, og så er det Fjøsnissen som ser til dyrestell og gårdsdrift. Er nissene fornøyd med deg kan du være trygg på at du får en god julefeiring og et godt nytt år. Dessverre ser vi stadig flere tegn til at nisser føler seg oversett og glemt i dagens julefeiring. Ferske tall viser at færre husstander setter ut julegrøt til nissen og mange melder om ugagn utført av Rampenisser. I år trenger vi din hjelp til å blidgjøre nissene slik at vi alle får en god jul. Bli med vår eminente nisseforsker Nelly K. Spiker som sammen med sine gode hjelpere tar på seg oppdraget med å blidgjøre nissene og redde julefeiringa i Sør-Varanger! Samovarteateret fortsetter tradisjonen med å invitere til julestemning i førjulstida. I år inviterer vi til en forestilling med både humor, spenning og masse julestemning for store og små. Kaffe og kaker er inkludert i billetten og dørene åpner ved oppstart. En produksjon av og med Samovarteateret. Varighet: I overkant av en time Anbefalt aldersgrense: Fra 6 år. (Foto: Julekort fra 1905 / Norsk Folkemuseum, Digtaltmuseum.no. Redigert av Samovarteateret.) Tilrettelegging : Vi strekker oss langt for at alle våre gjester skal få en fin opplevelse på teateret! Ta gjerne kontakt med oss på forhånd dersom du har behov for ekstra tilrettelegging. På den måten kan vi hjelpe deg best mulig. Kultursalen er tilrettelagt for hørselshemmede med Phonaksystem som kobles direkte på alle nyere høreapparat. Har du et høreapparat av eldre modell bes du ta kontakt slik at vi kan låne deg tilrettelagt utstyr. Lokalene er også tilrettelagt for rullestolbrukere og vi assisterer deg gjerne i heisen og med tilrettelagt plass i salen.",
+    "url": "https://samovarteateret.ticketco.events/no/en/e/jul_paa_samovarteateret_son",
+    "source": "TicketCo Norge",
     "sources": [
       {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://aquarama.no"
+        "name": "TicketCo Norge",
+        "url": "https://samovarteateret.ticketco.events/no/en/e/jul_paa_samovarteateret_son"
       }
     ]
   },
@@ -333,6 +95,29 @@
     ]
   },
   {
+    "id": "merged-daf859387bf8",
+    "title": "TOGETHER (gratis filmvisning)",
+    "date": "2026-11-29",
+    "time": "16:00",
+    "venue": "Cornerteateret",
+    "area": "Kristiansand",
+    "category": [
+      "food",
+      "show"
+    ],
+    "family": false,
+    "price": "",
+    "description": "TOGETHER – Palestine: From Violence to Vision Filmvisning | Dokumentar Mens norsk og internasjonal politikk fortsatt snakker om tostatsløsningen, stiller dokumentarfilmen TOGETHER – Palestine: From Violence to Vision spørsmålet: Hva kommer etterpå dersom tostatsløsningen ikke lenger er mulig? Gjennom 13 år med intervjuer og møter med palestinske, israelske og internasjonale stemmer undersøker filmskaper Truls Lie hvilke muligheter som finnes for en annen politisk framtid. Hvordan kan et samfunn der israelere og palestinere lever fritt sammen, se ut? Filmen samler et omfattende intervjumateriale med politikere, forskere, aktivister og andre sentrale stemmer i konflikten. Samtalene viser hvordan den politiske debatten på mange måter har gått i ring gjennom årene, men åpner også for å utforske andre løsninger enn den tradisjonelle tostatsmodellen. Medvirkende inkluderer: Francesca Albanese, Alaa Obeid, Pinar Çiftci, Espen Barth Eide, Dalit Baum, Farah Ashtar, Hanan Ashrawi, Salam Fayyad, Mads Gilbert, Ilan Pappé, Mustafa Barghouti, Jan Egeland, Noam Chomsky, Jeremy Corbyn og Omar Barghouti, med flere. Om filmen Originaltittel: Together – Palestine: From Violence to Vision Regi: Truls Lie Produksjonsland: Norge / Italia År: 2026 Varighet: 77 minutter Språk: Engelsk Undertekster: Engelsk // Den internasjonale solidaritetsdagen med Palestina – 29. november Filmvisningen er en del av markeringen av FNs internasjonale solidaritetsdag med det palestinske folk søndag 29. november. Markeringen starter på Torgallmenningen kl. 13.30 med appeller, før det blir solidaritetstog til Cornerteateret kl. 14.00. Kl. 15.00 vises dokumentarfilmen TOGETHER – Palestine: From Violence to Vision , med en kort innledning av filmens regissør, Truls Lie. Etter filmvisningen inviteres det til panelsamtale med Kjersti Berg, Osama Shaheen og Truls Lie, etterfulgt av mulighet for samtaler og mingling i foajeen. Kl. 18.00 fortsetter programmet med forestillingen NAZA . Foreløpig program: Kl. 13.30 – Appeller på Torgallmenningen Kl. 14.00 – Solidaritetstog til Cornerteateret Kl. 15.00 – Filmvisning: TOGETHER , med innledning av Truls Lie Ca. kl. 16.30 – Panelsamtale Kl. 18.00 – Forestillingen NAZA Programmet er foreløpig og kan bli justert.",
+    "url": "https://cornerteateret.ticketco.events/no/nb/e/together_gratis_filmvisning",
+    "source": "TicketCo Norge",
+    "sources": [
+      {
+        "name": "TicketCo Norge",
+        "url": "https://cornerteateret.ticketco.events/no/nb/e/together_gratis_filmvisning"
+      }
+    ]
+  },
+  {
     "id": "merged-ab22423be57c",
     "title": "Tenning av julegrana på Torvet",
     "date": "2026-11-29",
@@ -351,6 +136,28 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "www.julebyenkristiansand.no"
+      }
+    ]
+  },
+  {
+    "id": "merged-71bf24e8dd0d",
+    "title": "PALESTINE 36",
+    "date": "2026-11-30",
+    "time": "17:30",
+    "venue": "CINEMATEKET I KRISTIANSAND",
+    "area": "Kristiansand",
+    "category": [
+      "food"
+    ],
+    "family": false,
+    "price": "",
+    "description": "CINEMATEKET I KRISTIANSAND Filmvisning kl. 18:00. Billettsalget på nett stenger når kassen åpner på Cinemateket, en halvtime før hver visning. Det kan være masse billetter igjen, selv om man ikke får kjøpt på nett den siste halvtimen. Filminfo og trailer: www.krscinematek.no",
+    "url": "https://tikkio.com/events/66074-palestine-36",
+    "source": "Tikkio",
+    "sources": [
+      {
+        "name": "Tikkio",
+        "url": "https://tikkio.com/events/66074-palestine-36"
       }
     ]
   },
@@ -422,6 +229,50 @@
       {
         "name": "Kultur i kveld - Kristiansand",
         "url": "https://kulturikveld.no/arrangementer/kristiansand"
+      }
+    ]
+  },
+  {
+    "id": "merged-220fb724ea6f",
+    "title": "SLOVO HOUSE",
+    "date": "2026-12-01",
+    "time": "18:00",
+    "venue": "CINEMATEKET I KRISTIANSAND",
+    "area": "Kristiansand",
+    "category": [
+      "food"
+    ],
+    "family": false,
+    "price": "",
+    "description": "CINEMATEKET I KRISTIANSAND Filmvisning i samarbeid med Litthøbb. Samtale med dramatiker Ljuba Jakymtsjuk kl. 18:30. Film fra kl. 19:15. Kafé/bar åpen før og etter film. [18 års grense, pga. alkoholbevilling i Foajeen og salen] Billettsalget på nett stenger når kassen åpner på Cinemateket, en halvtime før hver visning. Det kan være masse billetter igjen, selv om man ikke får kjøpt på nett den siste halvtimen. Filminfo og trailer: www.krscinematek.no",
+    "url": "https://tikkio.com/events/66088-slovo-house",
+    "source": "Tikkio",
+    "sources": [
+      {
+        "name": "Tikkio",
+        "url": "https://tikkio.com/events/66088-slovo-house"
+      }
+    ]
+  },
+  {
+    "id": "merged-4659f64cfb13",
+    "title": "ALLE HAR DET BRA",
+    "date": "2026-12-02",
+    "time": "17:30",
+    "venue": "CINEMATEKET I KRISTIANSAND",
+    "area": "Kristiansand",
+    "category": [
+      "food"
+    ],
+    "family": false,
+    "price": "",
+    "description": "CINEMATEKET I KRISTIANSAND Filmvisning kl. 18:00. Kafé/bar åpen før og etter film. [18 års grense, pga. alkoholbevilling i Foajeen og salen] Billettsalget på nett stenger når kassen åpner på Cinemateket, en halvtime før hver visning. Det kan være masse billetter igjen, selv om man ikke får kjøpt på nett den siste halvtimen. Filminfo og trailer: www.krscinematek.no",
+    "url": "https://tikkio.com/events/66089-alle-har-det-bra",
+    "source": "Tikkio",
+    "sources": [
+      {
+        "name": "Tikkio",
+        "url": "https://tikkio.com/events/66089-alle-har-det-bra"
       }
     ]
   },
@@ -700,6 +551,28 @@
     ]
   },
   {
+    "id": "merged-0ec025188e2b",
+    "title": "WALLACE & GROMIT: VARULVKANINENS FORBANNELSE",
+    "date": "2026-12-03",
+    "time": "17:30",
+    "venue": "CINEMATEKET I KRISTIANSAND",
+    "area": "Kristiansand",
+    "category": [
+      "food"
+    ],
+    "family": false,
+    "price": "",
+    "description": "CINEMATEKET I KRISTIANSAND Filmvisning kl. 18:00. Billettsalget på nett stenger når kassen åpner på Cinemateket, en halvtime før hver visning. Det kan være masse billetter igjen, selv om man ikke får kjøpt på nett den siste halvtimen. Filminfo og trailer: www.krscinematek.no",
+    "url": "https://tikkio.com/events/66090-wallace-gromit-varulvkaninens-forbannelse",
+    "source": "Tikkio",
+    "sources": [
+      {
+        "name": "Tikkio",
+        "url": "https://tikkio.com/events/66090-wallace-gromit-varulvkaninens-forbannelse"
+      }
+    ]
+  },
+  {
     "id": "merged-ce26640f8bbd",
     "title": "A very Nashville christmas",
     "date": "2026-12-04",
@@ -727,20 +600,20 @@
   },
   {
     "id": "merged-aa7b698671a2",
-    "title": "DOT pres: Zimmermann - julekonsert - Ekstrakonsert - UTSOLGT!",
+    "title": "DOT pres: Zimmermann - julekonsert - UTSOLGT!",
     "date": "2026-12-04",
-    "time": "19:30",
+    "time": "22:00",
     "venue": "Kick Kulturscene",
     "area": "Kristiansand",
     "category": [
       "concert",
-      "culture",
       "food",
-      "show"
+      "show",
+      "culture"
     ],
     "family": false,
     "price": "",
-    "description": "Arrangementstidspunkt/konsertstart : 21:00 Dørene åpner : 60 min før Varighet : 60 min Servering : Mat Øl / Vin Alle rettigheter Aldersgrense : 18 Ledsager : Ledsager gratis med billett Adkomst : Alle busser, tog og ferger stanser i Kvadraturen (sentrum) med kort gangavstand til Kick Kulturhus. Rullestol : Ja Parkeringsmuligheter : Ja Linker: Arrangørens nettside Artistens nettside YouTube Spotify Instagram Facebook",
+    "description": "Konsert: DOT pres: Zimmermann - julekonsert - UTSOLGT! pÃ¥ Kick Kulturscene i Kristiansand. Arrangementstidspunkt/konsertstart : 21:00 DÃ¸rene Ã¥pner : 60 min fÃ¸r Varighet : 60 min Servering : Mat Ãl / Vin Alle rettigheter Aldersgrense : 18 Ledsager : Ledsager gratis med billett Adkomst : Alle busser, tog og ferger stanser i Kvadraturen (sentrum) med kort gangavstand til Kick Kulturhus. Rull Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
     "url": "https://kulturikveld.no/arrangementer/kristiansand",
     "source": "Kultur i kveld - Kristiansand",
     "sources": [
@@ -858,6 +731,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://tikkio.com/events/67223"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -960,6 +837,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1763026"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
