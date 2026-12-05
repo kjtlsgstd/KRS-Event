@@ -1,226 +1,5 @@
 [
   {
-    "id": "merged-ce26640f8bbd",
-    "title": "A very Nashville christmas",
-    "date": "2026-12-04",
-    "time": "18:30",
-    "venue": "Kilden teater og konserthus Multisalen",
-    "area": "Kristiansand S",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Erlend Gunstveit kommer hjem til Norge med en Nashville inspirert julekonsert i Kilden. Fjorårets konsert ble utsolgt og det ble satt opp ekstrakonsert, her gjelder det å sikre seg billett. Erlend bor i Nashville og er naturligvis påvirket av julestemningen der borte. Det loves nye elementer og sanger, men publikum får selvsagt Erlends flotte stemme, kjente klassikere og Erlends egen musikk, i en miks som garantert setter julestemning.",
-    "url": "https://kilden.com/",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kilden.com/"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-aa7b698671a2",
-    "title": "DOT pres: Zimmermann - julekonsert - UTSOLGT!",
-    "date": "2026-12-04",
-    "time": "22:00",
-    "venue": "Kick Kulturscene",
-    "area": "Kristiansand",
-    "category": [
-      "concert",
-      "food",
-      "show",
-      "culture"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Konsert: DOT pres: Zimmermann - julekonsert - UTSOLGT! pÃ¥ Kick Kulturscene i Kristiansand. Arrangementstidspunkt/konsertstart : 21:00 DÃ¸rene Ã¥pner : 60 min fÃ¸r Varighet : 60 min Servering : Mat Ãl / Vin Alle rettigheter Aldersgrense : 18 Ledsager : Ledsager gratis med billett Adkomst : Alle busser, tog og ferger stanser i Kvadraturen (sentrum) med kort gangavstand til Kick Kulturhus. Rull Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
-    "sources": [
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      },
-      {
-        "name": "Songkick Kristiansand",
-        "url": "https://www.songkick.com/concerts/43403865-zimmermann-at-kick-kulturscene?utm_medium=organic&utm_source=microformat"
-      },
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://www.ticketmaster.no/event/1036185243?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1"
-      }
-    ]
-  },
-  {
-    "id": "merged-44d6baa8e9c5",
-    "title": "Erik Faber @ Kristiansand Domkirke",
-    "date": "2026-12-04",
-    "time": "20:00",
-    "venue": "Kristiansand Domkirke",
-    "area": "Kristiansand",
-    "category": [
-      "culture",
-      "family",
-      "concert",
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Velkommen til en kveld der Erik - med glimt i øyet - utforsker og utfordrer oppveksten i en ikke-kristen familie i et kristent miljø. Fra dåp (ja, han er faktisk døpt), via barnehage med utvidet formålsparagraf, et par svært kristelige klasseforstandere, borgerlig konfirmasjon, en karriere som populærmusikkartist, til den han er nå; en undrende, syngende familiefar og møbelsnekker på førtiniogethalvt. Det blir julesalmer og julesanger fremført av Erik og et lokalt stjernelag av musikere: Stein Roger Sordal Michael Aadal Kenneth Silden Fantastiske Marte Wulff er gjest. Etter noen år med julekonserter i Posebyhaven har Erik endelig samlet mot nok til å leie domkirka og realisere konserten han har ruget på i mange år: En hedning synger julen inn Hjertelig velkommen til en annerledes førjulsopplevelse! Aldersgrense : Ingen aldersgrense Konsertstart : 20:00 Dørene åpner : 60 min. før Varighet : ca. 75 min. Ledsager til person med gyldig bevis : Ledsager gratis med billett Tilrettelagt for rullestol : Ja Parkeringsmuligheter : Ja Linker: Arrangørens nettside Artistens nettside",
-    "url": "https://www.songkick.com/concerts/43455740-erik-faber-at-kristiansand-domkirke?utm_medium=organic&utm_source=microformat",
-    "source": "Songkick Kristiansand",
-    "sources": [
-      {
-        "name": "Songkick Kristiansand",
-        "url": "https://www.songkick.com/concerts/43455740-erik-faber-at-kristiansand-domkirke?utm_medium=organic&utm_source=microformat"
-      },
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://www.ticketmaster.no/event/225131769?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1"
-      }
-    ]
-  },
-  {
-    "id": "merged-b65f116abf51",
-    "title": "Fanny og Alexander",
-    "date": "2026-12-04",
-    "time": "19:00",
-    "venue": "Cinemateket Trondheim - Olavskvartalet",
-    "area": "Kristiansand",
-    "category": [
-      "family",
-      "concert",
-      "food",
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Fanny och Alexander Sverige 1982 Regi og manus Ingmar Bergman Foto Sven Nykvist Musikk Daniel Bell Med Börje Ahlstedt, Harriet Andersson, Mats Bergman, Gunnar Björnstrand, Allan Edwall, Stina Ekblad, Ewa Fröling 3t 8m DCP Svensk tale, engelsk tekst Aldersgrense 15 år Fanny og Alexander er krøniken om familien Ekdahls liv. Den berettes gjennom gutten Alexanders følsomme øyne, og Alexander er på mange måter Bergmans alter ego i denne til dels selvbiografiske filmen. Med sin brede og inntrengende skildring av en gutts oppvekst er Fanny og Alexander også en studie av den kunstneriske fantasiens tilblivelse og utfoldelse. Filmen er inspirert av teateret. Henvisningene til teaterstykker som August Strindbergs Ett drömspel og William Shakespeares Hamlet er mange og tydelige.",
-    "url": "https://cinematekettrondheim.ticketco.events/no/en/e/fanny_og_alexander_2026_1",
-    "source": "TicketCo Norge",
-    "sources": [
-      {
-        "name": "TicketCo Norge",
-        "url": "https://cinematekettrondheim.ticketco.events/no/en/e/fanny_og_alexander_2026_1"
-      }
-    ]
-  },
-  {
-    "id": "merged-c3fa5832f989",
-    "title": "Garness @ Vågsbygd Kirke, Vågsbygd",
-    "date": "2026-12-04",
-    "time": "19:00",
-    "venue": "Vågsbygd Kirke, Vågsbygd",
-    "area": "Kristiansand",
-    "category": [
-      "culture"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Garness and Lewi Bergrud at Vågsbygd Kirke, Vågsbygd at 2026-12-04T19:00:00+0100",
-    "url": "https://www.songkick.com/concerts/43231367-garness-at-vagsbygd-kirke-vagsbygd?utm_medium=organic&utm_source=microformat",
-    "source": "Songkick Kristiansand",
-    "sources": [
-      {
-        "name": "Songkick Kristiansand",
-        "url": "https://www.songkick.com/concerts/43231367-garness-at-vagsbygd-kirke-vagsbygd?utm_medium=organic&utm_source=microformat"
-      }
-    ]
-  },
-  {
-    "id": "merged-608aba7df63b",
-    "title": "Julestandup EKSTRA SHOW",
-    "date": "2026-12-04",
-    "time": "19:00",
-    "venue": "Teateret Foajeen",
-    "area": "Kristiansand",
-    "category": [
-      "concert",
-      "food",
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "JULESTANDUP – en helaften på Teateret Julebuffet, standup og førjulsstemning – alt på én kveld. Gjør årets førjulskveld til noe ekstra. I desember inviterer Teateret til en helaften med Julestandup, hvor vi kombinerer julebuffet og standup med tre sterke komikere på scenen: Magnus Devold, Ahmed Mamow og Kjetil Moen. Her får du med andre ord hele julebordskvelden samlet på ett sted – god mat, god stemning og masse latter. Magnus Devold, kjent fra 71° nord, Kongen befaler og I kveld med Ylvis, byr på sin karakteristiske tørre og absurde humor. Ahmed Mamow, kjent fra Latter Live, Ikke lov å le på hytta, Kompani Lauritsen og 4ETG, leverer energisk standup, skarpe observasjoner og masse humor. Kjetil Moen, en av Sørlandets fremadstormende komikere, er kjent fra standupscenen og populære humorvideoer i sosiale medier. Han byr på gjenkjennelig humor – og et solid innslag av drøyt materiale. Julebuffet. Tre komikere. Én helaften. Kvelden starter kl. 19.00 i Teaterets restaurant, hvor dere får servert en deilig julebuffet med ribbe, pinnekjøtt, medisterkaker, julepølse og alt det gode tilbehøret som hører julen til. Vi sørger for alt av borddekking og oppsett, slik at dere kan senke skuldrene og nyte kvelden. Når klokken nærmer seg 21.00, trekker dere videre inn i salen, hvor det venter 1,5 timer med rå standup, god stemning og masse latter. Kl. 22.30 fortsetter festen i baren for dem som ønsker å bli igjen og nyte resten av kvelden. Alt ligger til rette for en fantastisk kveld med god mat, humor og hyggelig stemning! Perfekt for julebord med kollegaene, vennegjengen eller en førjulskveld med noen du er glad i. Dropp stresset med å planlegge julebordet selv. Du trenger bare å samle gjengen, så sørger vi for latter god stemning og deilig mat.",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1762652",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1762652"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-3dc7d490ce1e",
-    "title": "Oppkast + Ütakt (PØNK) // Vaktbua",
-    "date": "2026-12-04",
-    "time": "19:00",
-    "venue": "Vaktbua",
-    "area": "Kristiansand S",
-    "category": [
-      "concert",
-      "festival",
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "PØNK på Vaktbua denne kvelden! OPPKAST er et pønkeband fra Kristiansand, med lokale helter fra bl.a. Blot, Mental Disaster, PowerRide og Mellowmars. Musikken er inspirert av NOFX, Millencolin, No Use For A Name, Nirvana, en nyanse Blink-182 og uante mengder øl og Jäger. Vaktbua har hatt dem på besøk før og vi lover et vilt, energisk og fuktig liveshow!! https://oppkast.bandcamp.com/ ÜTAKT oppstod i kjølevannet av Løddepønk Wakestockfestival over en kopp kaffi i 2022, og har siden den tid gitt ut debutalbumet Ütukt som kom våren 2025. Albumet er produsert i Amber Studio med produsent Kim Lillestøl. Bandet består stort sett av nedfallsfrukt, men har spilt på seg mer og mer erfaring og selvtillit, så det er nå blitt gjærende nedfallsfrukt. ÜTAKT spiller kaos punk med dystre tekster, men kompenserer for det hele med verdens blideste trommis, Kawaii. Målet til dette energiske femkløveret er å gi alt hver gang de får muligheten til å stå på ei scene. ÜTAKT har spilt på flere ganger på Løddpønk Wakestockfestival, Arendal Rockeklubb, Last Train, Vaterland, Kanalrock, Vaktbua blandt flere.",
-    "url": "https://tikkio.com/events/67223",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://tikkio.com/events/67223"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      },
-      {
-        "name": "Tikkio",
-        "url": "https://tikkio.com/events/67223-oppkast-utakt-ponk-vaktbua"
-      }
-    ]
-  },
-  {
-    "id": "merged-e0cd62f4cf5a",
-    "title": "Sissels jul",
-    "date": "2026-12-04",
-    "time": "18:00",
-    "venue": "Kilden teater og konserthus Konsertsalen",
-    "area": "Kristiansand S",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "SISSELS JUL 2026 En magisk konsertopplevelse du ikke vil gå glipp av Ingen jul uten Sissel. Med «Sissels jul» har Sissel gang på gang trollbundet publikum i hele Norden. Hennes formidlingsevne, varme og unike stemme gjør det vel verdt å oppleve. Sammen med fantastiske musikere har publikum muligheten til å komme inn i et musikalsk vinter- og juleunivers som både berører og bringer frem smil og latter. «Sissels jul» er ingen reprise-konsert; den fornyes hvert år. Enten du er førstegangs-publikummer eller gjenganger: Du har mye å glede deg til! «Hvert år gjør jeg forandringer – for at konserten skal bli unik», sier Sissel. «Sissels jul» er igjen klar i 2026 – til å spre magisk vinter- og julestemning over hele Skandinavia. Presenteres av EARLY BIRD MUSIC i samarbeid med SKYSKRAPER ARTIST.",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1712919",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1712919"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
     "id": "merged-0b36d04caca3",
     "title": "Bror [Vise] // Vaktbua",
     "date": "2026-12-05",
@@ -245,6 +24,10 @@
       {
         "name": "Kultur i kveld - Kristiansand",
         "url": "https://kulturikveld.no/arrangementer/kristiansand"
+      },
+      {
+        "name": "Tikkio",
+        "url": "https://tikkio.com/events/64546-bror-vise-vaktbua"
       }
     ]
   },
@@ -283,28 +66,24 @@
     ]
   },
   {
-    "id": "merged-627daecd35ea",
-    "title": "Gullstrupene julekonsert",
+    "id": "merged-000026044a1a",
+    "title": "Jul på Grim 2026 på Qvarteret Tap Room",
     "date": "2026-12-05",
-    "time": "12:00",
-    "venue": "Kilden teater og konserthus Foajé Nord",
+    "time": "18:00",
+    "venue": "Qvarteret Tap Room",
     "area": "Kristiansand",
     "category": [
       "concert"
     ],
     "family": false,
     "price": "",
-    "description": "Gullstrupene inviterer til en skikkelig hyggestund med korsang og glede! Vi synger oss gjennom de mest kjente julesangene, og vi håper å gi vårt publikum en ordentlig god førjulsstemning. Og på våre konserter er det alltid lov å synge med!",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1763026",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
+    "description": "Jul på Grim 2026 på Qvarteret Tap Room (Setesdalsveien 13, Kristiansand) Dørene åpner kl. 18.00 Konsertstart kl. 18.30 Etter to utsolgte julekonserter med \"Jul på Grim\" ønsker vi velkommen til en ny stemningsfull julekonsert Qvarteret Tap Room (Setesdalsveien 13, Kristiansand), midt i hjertet av Kristiansands levende kulturbydel, nemlig Grim! Denne kvelden fylles Kulturbryggeriet med varme, glede og vakre toner når noen av byens fremste musikere går på scenen for å gi oss en uforglemmelig juleopplevelse. På scenen har vi den spellemannsprisvinnende artisten Askil Holm. Med røtter i Namsos og sitt hjerte i Kristiansand. Vi er også stolte av å ha med oss Oda Ulvøy, vokalist og låtskriver i bandet I am K. Oda har markert seg som en kraftfull stemme i norsk musikk, med to albumutgivelser og en imponerende turnéhistorikk. På gitar og flere andre instrumenter finner vi Kristofer Spangen, en multiinstrumentalist med bred erfaring fra både undervisning og scenekunst. På Tangenter er det Gunnar Sjur Ringøen.",
+    "url": "https://tikkio.com/events/60689-jul-pa-grim-2026-pa-grim-kulturbryggeri",
+    "source": "Tikkio",
     "sources": [
       {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1763026"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
+        "name": "Tikkio",
+        "url": "https://tikkio.com/events/60689-jul-pa-grim-2026-pa-grim-kulturbryggeri"
       }
     ]
   },
@@ -379,47 +158,24 @@
     ]
   },
   {
-    "id": "merged-0d0ed09d47a8",
-    "title": "Julesang i Kvadraturen",
+    "id": "merged-4cc2662ef5c9",
+    "title": "Kakemann - Dukkemann",
     "date": "2026-12-05",
     "time": "13:00",
-    "venue": "Kristiansand sentrum",
-    "area": "Kristiansand S",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Tre minikonserter i Kvadraturen med Gospelkoret Exodus! Kl 13:00 - Julebyens Scene på Torvet Kl 13:30 - Lillemarkens hovedetasjen v/Kid Kl 14:00 - Sandens Gospelkoret Exodus ønsker på spre musikalsk juleglede på tre steder i byen denne lørdagen. Med dyktige solister, sterke musikalske uttrykk og den varme, dynamiske klangen som koret er kjent for, ønsker vi å skape en opplevelse fylt av lys, fellesskap og ekte juleglede midt i byen pulserende sentrum. Musikalsk leder Tom Jarle Istad Kristiansen.",
-    "url": "https://www.facebook.com/gospelkoretexodus",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://www.facebook.com/gospelkoretexodus"
-      }
-    ]
-  },
-  {
-    "id": "merged-e78688b4ff86",
-    "title": "Kakemann - Dukkemann - Relæxt!",
-    "date": "2026-12-05",
-    "time": "12:00",
     "venue": "Kilden teater og konserthus Multisalen",
     "area": "Kristiansand S",
     "category": [
-      "show",
       "culture"
     ],
     "family": false,
     "price": "",
-    "description": "LørdagsKilden presenterer: Baldrian og Musa av og med Giert Werring. Før jul er kakemenn viktig for Baldrian og Musa. Kakemenn kan komme fra så mange slags plasser, og sannelig kan de også forsvinne på de utroligste steder. Bakeren vil i alle fall ha sine kakemenn for seg selv. Baking er ingen enkel sak og når ting begynner å gå galt, får det følger også for andre juleforberedelser. Men når det kommer til stykket – hva er det viktigste i julen? Musa vet svaret! Fra 3 år Varighet ca. 30 minutter Denne Baldrian og Musa forestillingen inngår i Kildens Relæxt-program med tilrettelagte rammer, som skal gjøre det enklere for flere å delta. Her er det lov å både snakke høyt, le, gråte, tikse, og rope, og gå ut og inn av salen så mye man måtte ønske. Relæxt er hysj-fri sone. Forestillingen i seg selv er ikke tilrettelagt; dette gjelder kun rammene rundt, og alle er hjertelig velkommen til å være med.",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1749120",
+    "description": "Før jul er kakemenn viktig for Baldrian og Musa. Kakemenn kan komme fra så mange slags plasser, og sannelig kan de også forsvinne på de utroligste steder. Bakeren vil i alle fall ha sine kakemenn for seg selv. Baking er ingen enkel sak og når ting begynner å gå galt, får det følger også for andre juleforberedelser. Men når det kommer til stykket – hva er det viktigste i julen? Musa vet svaret – for finnes det noe mer fantastisk å gi bort enn seg selv? Fra 3 år Varighet ca. 35 minutter",
+    "url": "https://tix.no/nb/kilden/buyingflow/tickets/15905/",
     "source": "Kvadraturen - Hva skjer i Kristiansand",
     "sources": [
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1749120"
+        "url": "https://tix.no/nb/kilden/buyingflow/tickets/15905/"
       }
     ]
   },
@@ -730,6 +486,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1712910"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -796,6 +556,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1759039"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -862,6 +626,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1712909"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -873,7 +641,8 @@
     "venue": "Teateret Intimscenen",
     "area": "Kristiansand S",
     "category": [
-      "culture"
+      "culture",
+      "show"
     ],
     "family": false,
     "price": "",
@@ -884,6 +653,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1755167"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -954,6 +727,28 @@
     ]
   },
   {
+    "id": "merged-febcbd413236",
+    "title": "JULEFRED m Jardar Kristiansand",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "venue": "Kristiansand domkirke",
+    "area": "Kristiansand",
+    "category": [
+      "concert"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Konsert: JULEFRED m Jardar Kristiansand pÃ¥ Kristiansand domkirke i Kristiansand. NORDNORSK JULEFRED TIL KRISTIANSAND DOMKIRKE! Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
+    "url": "https://kulturikveld.no/arrangementer/kristiansand",
+    "source": "Kultur i kveld - Kristiansand",
+    "sources": [
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
+      }
+    ]
+  },
+  {
     "id": "merged-99324c462c96",
     "title": "Kurt Nilsen",
     "date": "2026-12-11",
@@ -972,6 +767,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1655279"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -1039,6 +838,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kilden.com/program/47648-swingende-jul-med-christianssand-storband/"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -2143,6 +1946,28 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1735870"
+      }
+    ]
+  },
+  {
+    "id": "merged-64c734ec567e",
+    "title": "ImproTorsdag",
+    "date": "2027-01-21",
+    "time": "20:00",
+    "venue": "Teateret Intimscenen",
+    "area": "Kristiansand",
+    "category": [
+      "show"
+    ],
+    "family": false,
+    "price": "",
+    "description": "KrsImpro stiller med improvisatører som er klare for å skape en once-in-a-lifetime forestilling. Vi byr på god stemning, tull og tøys. Ta med deg en venn eller ti, dette kan blir gøy.",
+    "url": "https://kvadraturen.no/kalender/hendelse?id=1691418",
+    "source": "Kvadraturen - Hva skjer i Kristiansand",
+    "sources": [
+      {
+        "name": "Kvadraturen - Hva skjer i Kristiansand",
+        "url": "https://kvadraturen.no/kalender/hendelse?id=1691418"
       }
     ]
   },
@@ -5196,6 +5021,30 @@
     ]
   },
   {
+    "id": "merged-db4f1bfaa57a",
+    "title": "Hamlet",
+    "date": "2027-05-19",
+    "time": "18:30",
+    "venue": "Sjølystveien 2, 4610 Kristiansand",
+    "area": "Kristiansand",
+    "category": [
+      "family",
+      "food",
+      "show"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Norge, 1905. Unionen med Sverige er oppløst, og landet står foran en ny tid. I en familie preget av farens plutselige død forsøker alle å finne veien videre. Hamlet mister fotfestet når moren Gertrude søker trøst hos Claudius, farens bror. Selv føler han at han må ta farens plass. Mens de andre prøver å gå videre, vokser mistanken hans: Hvem kan han stole på? I denne versjonen av Shakespeares Hamlet fortelles historien nesten uten ord. Bevegelse, bilder og lyd bærer handlingen, mens visne blomster og falmede farger gjør familiens sorg synlig. I et hjem som langsomt forfaller, glir minner, frykt og virkelighet over i hverandre. Hamlet er en nær fortelling om en mor og en sønn, bundet sammen av kjærlighet og splittet av sorg. Hva må vi gi slipp på for å komme videre? Forestillingen varer ca 1 time. Målgruppe: Unge og voksne. Om regissøren Ramesh Meyyappan bearbeider og regisserer Hamlet. Han er en singaporeansk teaterkunstner bosatt i Glasgow som arbeider som regissør, skuespiller og dramatiker. Som døv scenekunstner har han utviklet et visuelt fortellerspråk der kropp, bevegelse og sceniske bilder bærer handlingen på tvers av språk. Forestillingene hans har turnert i mer enn 20 land. Meyyappan har tidligere utforsket Shakespeare i LEAR, inspirert av Kong Lear. For Teater Manu regisserte han også Livsfrisen, som tok utgangspunkt i Edvard Munchs malerier og fikk svært god respons fra publikum. Nå vender han tilbake med Hamlet, der sorg, minner og mistanke får form gjennom bilder, lyd og bevegelse. Med over 25 års erfaring skaper den anerkjente teaterkunstneren Ramesh Meyyappan sterke fortellinger gjennom visuelt teater. Han bygger på et helt liv med visuell kommunikasjon og kombinerer dukketeater, animasjon, luftakrobatikk og illusjon i forestillinger som fenger og er tilgjengelige for alle. Opplev en kunstner som skaper et felles språk gjennom scenekunsten.",
+    "url": "https://teatermanu.no/produksjoner/hamlet/",
+    "source": "Kvadraturen - Hva skjer i Kristiansand",
+    "sources": [
+      {
+        "name": "Kvadraturen - Hva skjer i Kristiansand",
+        "url": "https://teatermanu.no/produksjoner/hamlet/"
+      }
+    ]
+  },
+  {
     "id": "merged-350d59a6d8c0",
     "title": "Hamlet - Teater Manu",
     "date": "2027-05-19",
@@ -5354,6 +5203,28 @@
     ]
   },
   {
+    "id": "merged-25a64d5ef978",
+    "title": "Sordal @ Posebyhaven Scene",
+    "date": "2027-06-03",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Sordal and Stein Roger Sordal at Posebyhaven Scene at 2027-06-03T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557162-sordal-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557162-sordal-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
     "id": "merged-eb5d447c879a",
     "title": "BAKGÅRDENS MUSIKKBINGO 4. JUNI",
     "date": "2027-06-04",
@@ -5372,6 +5243,28 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://tikkio.com/events/67298"
+      }
+    ]
+  },
+  {
+    "id": "merged-ef155ed89ef9",
+    "title": "Beharie @ Posebyhaven Scene",
+    "date": "2027-06-09",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Beharie at Posebyhaven Scene at 2027-06-09T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557130-beharie-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557130-beharie-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
       }
     ]
   },
@@ -5417,6 +5310,72 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1733318"
+      }
+    ]
+  },
+  {
+    "id": "merged-b8c53f52e6de",
+    "title": "Daniel Kvammen @ Posebyhaven Scene",
+    "date": "2027-06-11",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Daniel Kvammen at Posebyhaven Scene at 2027-06-11T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557200-daniel-kvammen-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557200-daniel-kvammen-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-2bc20c7928d8",
+    "title": "Frida Ånnevik @ Posebyhaven Scene",
+    "date": "2027-06-16",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Frida Ånnevik at Posebyhaven Scene at 2027-06-16T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557161-frida-annevik-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557161-frida-annevik-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-19481835e80b",
+    "title": "Bjorn Tomren @ Posebyhaven Scene",
+    "date": "2027-06-17",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Bjorn Tomren at Posebyhaven Scene at 2027-06-17T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557141-bjorn-tomren-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557141-bjorn-tomren-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
       }
     ]
   },
@@ -5467,6 +5426,116 @@
     ]
   },
   {
+    "id": "merged-b5ed397eae70",
+    "title": "Erik Faber @ Posebyhaven Scene",
+    "date": "2027-06-23",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Erik Faber at Posebyhaven Scene at 2027-06-23T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557173-erik-faber-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557173-erik-faber-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-ce476c34386b",
+    "title": "Oystein Greni @ Posebyhaven Scene",
+    "date": "2027-06-24",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Oystein Greni at Posebyhaven Scene at 2027-06-24T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557132-oystein-greni-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557132-oystein-greni-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-aa111d877366",
+    "title": "Aadal @ Posebyhaven Scene",
+    "date": "2027-06-29",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Aadal at Posebyhaven Scene at 2027-06-29T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557184-aadal-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557184-aadal-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-4c8825472c8f",
+    "title": "Helene Bøksle @ Posebyhaven Scene",
+    "date": "2027-06-30",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Helene Bøksle at Posebyhaven Scene at 2027-06-30T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557127-helene-boksle-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557127-helene-boksle-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-5f9ac19a3ed3",
+    "title": "SOL HEILO @ Posebyhaven Scene",
+    "date": "2027-07-01",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "SOL HEILO at Posebyhaven Scene at 2027-07-01T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557123-sol-heilo-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557123-sol-heilo-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
     "id": "merged-ae6a1f7b8cff",
     "title": "Berghman @ Palmesus",
     "date": "2027-07-02",
@@ -5485,6 +5554,50 @@
       {
         "name": "Songkick Kristiansand",
         "url": "https://www.songkick.com/concerts/43457646-berghman-at-palmesus?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-9e2e241d65d8",
+    "title": "Magnus Grønneberg @ Posebyhaven Scene",
+    "date": "2027-07-06",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Magnus Grønneberg at Posebyhaven Scene at 2027-07-06T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557135-magnus-gronneberg-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557135-magnus-gronneberg-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-e20c31372fa9",
+    "title": "Minor Majority @ Posebyhaven Scene",
+    "date": "2027-07-08",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Minor Majority at Posebyhaven Scene at 2027-07-08T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557159-minor-majority-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557159-minor-majority-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
       }
     ]
   },
@@ -5535,6 +5648,80 @@
     ]
   },
   {
+    "id": "merged-ae72ea034067",
+    "title": "Unni Wilhelmsen @ Posebyhaven Scene",
+    "date": "2027-07-28",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Unni Wilhelmsen at Posebyhaven Scene at 2027-07-28T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557122-unni-wilhelmsen-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557122-unni-wilhelmsen-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-9261e1893c91",
+    "title": "Eva Weel Skram @ Posebyhaven Scene",
+    "date": "2027-07-29",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Eva Weel Skram at Posebyhaven Scene at 2027-07-29T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557186-eva-weel-skram-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557186-eva-weel-skram-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      }
+    ]
+  },
+  {
+    "id": "merged-de9fae18739e",
+    "title": "D'Sound @ Posebyhaven Scene",
+    "date": "2027-08-05",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture",
+      "concert",
+      "festival",
+      "food",
+      "show"
+    ],
+    "family": false,
+    "price": "",
+    "description": "D'Sound D'Sound, etablert i Oslo i 1993, har i over 30 år vært et ledende navn innen norsk musikk. Med sin unike miks av acid jazz, soul, R&B, funk, pop og drum 'n' bass, har Kim Ofstad (trommer), Jonny Sjo (bass) og Simone Eriksrud (vokal) skapt låter som «Real Name», «Smooth Escape» og «Down on the Street» – uforglemmelige klassikere som har gjort bandet til en favoritt både nasjonalt og internasjonalt. Debutalbumet «Spice of Life» (1997) etablerte D'Sound som en kraft på musikkscenen, og gjennom årene har de turnert Europa, gjort suksess i Asia og fylt konsertsaler med sin dynamiske tilstedeværelse. I 2025 ga bandet ut ferskt materiale med singlen \"Crybaby\" og «Sweet Music - Live at Rockefeller Music Hall, 2001» digitalt for første gang, et legendarisk konsertopptak som tidligere kun var tilgjengelig på DVD. D'Sound gjennomførte også flere konserter bl.a. på SALT i Oslo, Balejazz, Sande Jazzfestival, Ibsenhuset og Bølgen kulturhus, og med sin tidløse musikk og energiske live-shows fortsetter bandet å være en sentral kraft på den norske musikkscenen! Velkommen! Arrangementstidspunkt/konsertstart : 20:00 Dørene åpner : 120 min før Varighet : 75 min Servering : Mat Øl / Vin Aldersgrense : 18 Ledsager : Ledsager gratis med billett - Maks antall: 2 Adkomst : Rullestol : Ja Parkeringsmuligheter : Nei Arrangørens nettside: gamabooking.no",
+    "url": "https://www.songkick.com/concerts/43557154-dsound-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557154-dsound-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
+      },
+      {
+        "name": "Kvadraturen - Hva skjer i Kristiansand",
+        "url": "https://www.ticketmaster.no/event/836139038?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1"
+      }
+    ]
+  },
+  {
     "id": "merged-ee28271b524a",
     "title": "Presidentinnene 2027",
     "date": "2027-08-06",
@@ -5555,6 +5742,28 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1739634"
+      }
+    ]
+  },
+  {
+    "id": "merged-a860e8993eb5",
+    "title": "Bjorn Berge @ Posebyhaven Scene",
+    "date": "2027-08-19",
+    "time": "20:00",
+    "venue": "Posebyhaven Scene",
+    "area": "Kristiansand",
+    "category": [
+      "culture"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Bjorn Berge at Posebyhaven Scene at 2027-08-19T20:00:00+0200",
+    "url": "https://www.songkick.com/concerts/43557179-bjorn-berge-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
+    "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43557179-bjorn-berge-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
       }
     ]
   },
@@ -5581,14 +5790,13 @@
     ]
   },
   {
-    "id": "merged-639283c7cca3",
-    "title": "Green Carnation @ Posebyhaven Scene",
+    "id": "merged-4a735e6e9fab",
+    "title": "Konsert med Green Carnation akustisk i Posebyhaven",
     "date": "2027-08-27",
-    "time": "20:00",
+    "time": "",
     "venue": "Posebyhaven Scene",
-    "area": "Kristiansand",
+    "area": "Kristiansand S",
     "category": [
-      "culture",
       "concert",
       "food",
       "show"
@@ -5596,13 +5804,9 @@
     "family": false,
     "price": "",
     "description": "Green Carnation (akustisk) i Posebyhaven Etter ett års pause, er det igjen klart for sesongavslutning med Green Carnation i akustisk drakt på Posebyhaven Scene. Dermed blir en omfattende sommersesong med utekonserter på den idylliske scenen i Posebyen avsluttet med bandet som senest i september 2026 trakk folk fra 21 ulike land til sin utsolgte konsert i Kilden teater og konserthus. Green Carnations akustiske uttrykk har blitt kjent for sine melankolske og rolige øyeblikk forsterket av sterke melodier og tekster. Bandets kritikerroste akustiske plate «The Acoustic Verses», opprinnelig utgitt i 2006, er utgangspunktet for konserten, men tradisjonen tro vil det også bli plass til akustiske tolkninger av låter fra bandets øvrige album og en og annen tolkning av andres låter. De siste årene har ikke stått i det akustiske uttrykkets tegn for Green Carnation, som har gitt ut albumtrilogien A Dark Poem i 2025 og 2026, med påfølgende turnévirksomhet i hele verden. Konserten i Posebyhaven blir den eneste i dette formatet i 2027. Green Carnation akustisk 2027: Kjetil Nordhus (vokal) Stein Roger Sordal (bass, gitar vokal) Trond Breen (gitar, lapsteel) Bjørn Harstad (gitar) Ingrid Ose (fløyte) Øystein Tønnessen (tangenter) Jonathan Perez (trommer) Velkommen! Arrangementstidspunkt/konsertstart : 20:00 Dørene åpner : 120 min før Varighet : 75 min Servering : Mat Øl / Vin Aldersgrense : 18 Ledsager : Ledsager gratis med billett Rullestol : Ja Parkeringsmuligheter : Ja Arrangørens nettside Artistens nettside",
-    "url": "https://www.songkick.com/concerts/43468504-green-carnation-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat",
-    "source": "Songkick Kristiansand",
+    "url": "https://www.ticketmaster.no/event/1423978636?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1",
+    "source": "Kvadraturen - Hva skjer i Kristiansand",
     "sources": [
-      {
-        "name": "Songkick Kristiansand",
-        "url": "https://www.songkick.com/concerts/43468504-green-carnation-at-posebyhaven-scene?utm_medium=organic&utm_source=microformat"
-      },
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://www.ticketmaster.no/event/1423978636?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1"
@@ -6069,14 +6273,13 @@
     ]
   },
   {
-    "id": "merged-e8cf5a341e07",
-    "title": "Karpe @ Kick Kulturscene",
+    "id": "merged-2033f4c2d63e",
+    "title": "KARPE (DIEM) - OVERTIME/OVERKILL (2000-2028)",
     "date": "2028-04-29",
-    "time": "21:00",
+    "time": "",
     "venue": "Kick Kulturscene",
-    "area": "Kristiansand",
+    "area": "Kristiansand S",
     "category": [
-      "culture",
       "concert",
       "food",
       "show"
@@ -6084,38 +6287,12 @@
     "family": false,
     "price": "",
     "description": "Karpe annonserer sine aller siste konserter noensinne, og Kristiansand er et av stoppene. 29. og 30. april 2028 har Karpe sin aller siste konsert i Kristiansand. Billetter legges ut for salg torsdag 17. september kl. 09.00 via www.karpe4life.no Dørene åpner: kl. 19.00 Konsertstart: kl 21.00 Aldersgrense: 18 år, ingen vergeordning Foto og lydopptak forbudt - Konsertene har absolutt mobilforbud. Slik fungerer det: Ved ankomst legges telefonen din i en låsbar Yondr-pose, som du beholder selv hele kvelden. Trenger du telefonen, kan posen åpnes av personalet i egne mobilsoner på arenaen – og låses igjen før du går inn igjen. Posen åpnes og returneres når konserten er over. Ulovlig bruk av telefon i konsertområdet fører til utvisning. Husk å ta med bankkort til kjøp på arenaen. Takk for at du er med på å skape en mobilfri opplevelse sammen med Karpe! Les mer om Yondr: https://www.overyondr.com/phone-locking-pouch På grunn av innsjekk av mobiltelefoner anbefaler vi publikum å komme tidlig, dørene åpner kl. 19:00. Arrangementstidspunkt/konsertstart : 21:00 Dørene åpner : 120 min før Varighet : 120 min Servering : Mat Øl / Vin Alle rettigheter Aldersgrense : 18 Ledsager : Ledsager gratis med billett Adkomst : Alle busser, tog og ferger stanser i Kvadraturen (sentrum) med kort gangavstand til Kick Kulturhus. Rullestol : Ja Parkeringsmuligheter : Ja Linker: Arrangørens nettside Artistens nettside YouTube Spotify Instagram Facebook",
-    "url": "https://www.songkick.com/concerts/43413402-karpe-at-kick-kulturscene?utm_medium=organic&utm_source=microformat",
-    "source": "Songkick Kristiansand",
+    "url": "https://www.ticketmaster.no/event/1152076361?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1",
+    "source": "Kvadraturen - Hva skjer i Kristiansand",
     "sources": [
-      {
-        "name": "Songkick Kristiansand",
-        "url": "https://www.songkick.com/concerts/43413402-karpe-at-kick-kulturscene?utm_medium=organic&utm_source=microformat"
-      },
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://www.ticketmaster.no/event/1152076361?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1"
-      }
-    ]
-  },
-  {
-    "id": "merged-ce00b0516536",
-    "title": "Karpe @ Kick Kulturscene",
-    "date": "2028-04-30",
-    "time": "21:00",
-    "venue": "Kick Kulturscene",
-    "area": "Kristiansand",
-    "category": [
-      "culture"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Karpe and Dirty Old Town at Kick Kulturscene at 2028-04-30T21:00:00+0200",
-    "url": "https://www.songkick.com/concerts/43413407-karpe-at-kick-kulturscene?utm_medium=organic&utm_source=microformat",
-    "source": "Songkick Kristiansand",
-    "sources": [
-      {
-        "name": "Songkick Kristiansand",
-        "url": "https://www.songkick.com/concerts/43413407-karpe-at-kick-kulturscene?utm_medium=organic&utm_source=microformat"
       }
     ]
   }
