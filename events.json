@@ -1,58 +1,33 @@
 [
   {
-    "id": "merged-b8fa9e690c00",
-    "title": "Et juleshow med Jonis Josef og Steinar \"Fenomenet\" Hallert",
-    "date": "2026-12-18",
-    "time": "22:00",
-    "venue": "KRS Live",
+    "id": "merged-d54e17a0b7e9",
+    "title": "EKSTRAFORESTILLING: Jul i svingen",
+    "date": "2026-12-19",
+    "time": "14:30",
+    "venue": "Nærøysund Kulturhus",
     "area": "Kristiansand",
     "category": [
+      "family",
       "concert",
+      "food",
       "show"
     ],
     "family": false,
     "price": "",
-    "description": "Stenar og Jonis lover deg magi og nye, dyre triks, vitser, sketsjer og mye mer i sitt nye, helsprø julekonsept! Det blir (litt) julestemning, det blir masse latter, det blir kule gjester, og skikkelig fest! Stenar åpner seg (kanskje) for første gang om det å stå i spagat mellom to kulturer. Jonis derimot, velger å ikke åpne seg denne gangen. Vel møtt! Arrangementstidspunkt/konsertstart : 21:00 Dørene åpner : 60 min før Varighet : 75 min Servering : Øl / Vin Aldersgrense : 18 Ledsager : Ledsager gratis med billett - Maks antall: 10 Rullestol : Ja Parkeringsmuligheter : Nei",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
+    "description": "De siste to årene har Det Gode Teateret spilt rundt om i Midt-Norge. Stykker som kan nevnes er «Jul i Blåfjell», «Jul på Månetoppen», «Jungelboken», «Olsenbanden jr. på Cirkus» og «Brødrene Løvehjerte». Nå kommer denne familiegleden av en juleforestilling til midtnorske scener. Jul i Svingen ble første gang vist som julekalender på NRK i 2006 og ble raskt en folkefavoritt. Endelig kan vi glede det midtnorske publikummet med Jul i Svingen som musikkteater! Forestillingen passer for hele familien, 3-100 år. Varighet, ca. 2 timer inkludert pause. PREMIERE 14. desember 2026. Spilles på midt-norsk turne fra november og desember 2026. HANDLING Bli med til Svingen – et sted fylt av vennskap, rare påfunn og utfordringer Linus og vennene hans må takle sammen. Desember i Svingen byr på både kjente juletradisjoner og høyst uvanlige hendelser. Og merkelig nok er Marvin, pappaen til Linus, ofte involvert når noe går galt… Som den gangen Linus åpner adventskalenderen 1. desember – og pakkene er tomme? Samme dag samles hele Svingen for å tenne det store juletreet. Uten å avsløre for mye kan vi røpe at det blir et juletrearrangement Svingen sent vil glemme. Slik fortsetter desember med overraskelser, latter og magiske øyeblikk. Hvem stikker av med seieren i den tradisjonelle skistafetten mellom Svingen og nabobygda Sletta? Og hvem får æren av å være Lucia i år? Ta med hele familien – eller en god venn – og opplev hvordan det kjente og kjære universet vekkes til live i førjulstiden! ROLLELISTE Kommer etter hvert på nettsiden vår: https://detgodeteateret.no KUNSTNERISK TEAM Av: Kjetil Indregaard Dramatisert for scenen av: Kjetil Indregard Musikk: Odd Nordstoga / John Vinge Sangtekster: Odd Nordstoga / Kjetil Indregard Original musikalsk arrangør: John Vinge Regi: Kenneth Engen & Adrian Nygård Produsent: Adrian Nygård & Kenneth Engen Det Gode Teateret Basert på NRKs julekalender “Jul i Svingen”, produsert av NRK. Manuskript av Kjetil Indregaard. TV-regi: Atle Knudsen. Musikk: Odd Nordstoga. Teaterforlag: Teaterforlaget Songbird AS",
+    "url": "https://kulturinaroy.ticketco.events/no/en/e/ekstraforestilling_jul_i_svinhen",
+    "source": "TicketCo Norge",
     "sources": [
       {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      },
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://www.ticketmaster.no/event/191045639?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1"
+        "name": "TicketCo Norge",
+        "url": "https://kulturinaroy.ticketco.events/no/en/e/ekstraforestilling_jul_i_svinhen"
       }
     ]
   },
   {
-    "id": "merged-5f1088456be4",
-    "title": "Julenatt i Kristiansand Domkirke",
-    "date": "2026-12-18",
-    "time": "21:00",
-    "venue": "Kristiansand Domkirke",
-    "area": "Kristiansand S",
-    "category": [
-      "family",
-      "concert"
-    ],
-    "family": true,
-    "price": "",
-    "description": "Velkommen til en gratis , stemningsfull konsert med Ynglingeforeningens Musikkorps, og solistene Bjøro Hildebrandt & Line Marie Ringdal Hjelseth. Overskuddet fra kollekten går til Kirkens ungdomsprosjekt (KUPP) som driver forebyggende og relasjonelt arbeid for barn og unge i utsatte livssituasjoner.",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1767038",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1767038"
-      }
-    ]
-  },
-  {
-    "id": "merged-6625e03b8fb3",
+    "id": "merged-fa42fa18ef01",
     "title": "Juleshow med Stian Nedrejord",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "time": "20:00",
     "venue": "Teateret Hovedscenen",
     "area": "Kristiansand",
@@ -76,9 +51,9 @@
     ]
   },
   {
-    "id": "merged-22a63fac8485",
+    "id": "merged-ef268655642c",
     "title": "Jøss, det er jul!",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "time": "20:00",
     "venue": "Teateret Intimscenen",
     "area": "Kristiansand S",
@@ -95,121 +70,6 @@
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1762164"
       },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-41c7ab99d6e1",
-    "title": "Kristoffer Birkedal Julekonsert // Rådhuscafeen",
-    "date": "2026-12-18",
-    "time": "18:00",
-    "venue": "Rådhuscafeen",
-    "area": "Kristiansand",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Kjære venner. Vi inviterer til julekonsert på Rådhuscafeen den 18 Desember i våres fine gamle hjemby Kristiansand. Vi håper virkelig dere har lyst å komme å høre på! Med vennlig hilsen. Kristoffer Birkedal Marius Eriksen & Daniel Funk",
-    "url": "https://tikkio.com/events/67762-kristoffer-birkedal-julekonsert-radhuscafeen",
-    "source": "Tikkio",
-    "sources": [
-      {
-        "name": "Tikkio",
-        "url": "https://tikkio.com/events/67762-kristoffer-birkedal-julekonsert-radhuscafeen"
-      }
-    ]
-  },
-  {
-    "id": "merged-942d81b149e3",
-    "title": "SPIRIT IN THE DARK // HAUBITZ HALL SALONGEN",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "venue": "Haubitz Hall",
-    "area": "Kristiansand",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Konsert: SPIRIT IN THE DARK // HAUBITZ HALL SALONGEN pÃ¥ Haubitz Hall i Kristiansand Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
-    "sources": [
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-bc0d990249de",
-    "title": "Torfinn McKenzie [folk/indie] // Vaktbua",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "venue": "Vaktbua",
-    "area": "Kristiansand",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Konsert: Torfinn McKenzie [folk/indie] // Vaktbua pÃ¥ Vaktbua i Kristiansand. Torfinn McKenzie is an independent indie/folk artist blending introspective songwriting with atmospheric production.Drawing inspiration from real life and raw emotion, his music explores love, grief, growth, and the in-between moments that shape us. With a strong musical background and a passion for Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
-    "sources": [
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-623bc51e9c42",
-    "title": "Valentourettes speller Jokke",
-    "date": "2026-12-18",
-    "time": "21:00",
-    "venue": "Kick Kulturscene",
-    "area": "Kristiansand",
-    "category": [
-      "concert",
-      "culture"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Konsert: Valentourettes speller Jokke pÃ¥ Kick Kulturscene i Kristiansand. Valentourettes ble satt sammen i 2003 med det formÃ¥l Ã¥ fremfÃ¸re Joachim Nielsens sanger pÃ¥ Ã©n enkelt konsert, men mottagelsen pÃ¥ denne ene konserten var sÃ¥ enorm at gutta fikk blod pÃ¥ tann og fortsatte sammen. Medlemmene har bakgrunn fra bÃ¥de Jokke & Valentinerne og Jokke Med Tourettes, og som bandn Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
-    "sources": [
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      },
-      {
-        "name": "Songkick Kristiansand",
-        "url": "https://www.songkick.com/concerts/42959186-valentourettes-at-kick-kulturscene?utm_medium=organic&utm_source=microformat"
-      }
-    ]
-  },
-  {
-    "id": "merged-e28201182228",
-    "title": "JÃ¸ss, det er jul!",
-    "date": "2026-12-19",
-    "time": "21:00",
-    "venue": "Teateret",
-    "area": "Kristiansand",
-    "category": [
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Humor: JÃ¸ss, det er jul! pÃ¥ Teateret i Kristiansand. JÃ¸ss, det er jul! Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
-    "sources": [
       {
         "name": "Kultur i kveld - Kristiansand",
         "url": "https://kulturikveld.no/arrangementer/kristiansand"
@@ -286,28 +146,6 @@
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1741066"
       },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-74d0ca63ee44",
-    "title": "âEâ du soltenâ - med Stian Nedrejord",
-    "date": "2026-12-19",
-    "time": "21:00",
-    "venue": "Teateret",
-    "area": "Kristiansand",
-    "category": [
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Humor: âEâ du soltenâ - med Stian Nedrejord pÃ¥ Teateret i Kristiansand. âEâ du soltenâ Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
-    "sources": [
       {
         "name": "Kultur i kveld - Kristiansand",
         "url": "https://kulturikveld.no/arrangementer/kristiansand"
@@ -574,9 +412,9 @@
   },
   {
     "id": "merged-e99968c9a9b1",
-    "title": "ROSA ROOM @ KRS LIVE 2026 @ KRS Live",
+    "title": "ROSA ROOM @ KRS LIVE 2026",
     "date": "2026-12-26",
-    "time": "22:00",
+    "time": "23:00",
     "venue": "KRS Live",
     "area": "Kristiansand",
     "category": [
@@ -585,9 +423,13 @@
     "family": false,
     "price": "",
     "description": "Velkommen tilbake til Norges største boiler room, på KRS Live! Følg @rosaroom.no på Instagram for artist-lineup & oppdateringer. Arrangementstidspunkt/konsertstart : 21:00 Dørene åpner : 60 min før Servering : Øl / Vin Alle rettigheter Aldersgrense : 20 Ledsager : Ledsager gratis med billett - Begrenset antall. Vis gyldig offisielt ledsagerbevis Rullestol : Ja Parkeringsmuligheter : Nei",
-    "url": "https://www.songkick.com/festivals/3815207-rosa-room-krs-live/id/43533348-rosa-room--krs-live-2026?utm_medium=organic&utm_source=microformat",
-    "source": "Songkick Kristiansand",
+    "url": "https://kulturikveld.no/arrangementer/kristiansand",
+    "source": "Kultur i kveld - Kristiansand",
     "sources": [
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
+      },
       {
         "name": "Songkick Kristiansand",
         "url": "https://www.songkick.com/festivals/3815207-rosa-room-krs-live/id/43533348-rosa-room--krs-live-2026?utm_medium=organic&utm_source=microformat"
@@ -642,6 +484,50 @@
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1763857"
       },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
+      }
+    ]
+  },
+  {
+    "id": "merged-77e49bca8c59",
+    "title": "Romjulskonserten // Faber - Hugo - Sordal // Haubitz Hall",
+    "date": "2026-12-27",
+    "time": "20:00",
+    "venue": "Haubitz Hall",
+    "area": "Kristiansand",
+    "category": [
+      "concert"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Konsert: Romjulskonserten // Faber - Hugo - Sordal // Haubitz Hall pÃ¥ Haubitz Hall i Kristiansand Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
+    "url": "https://kulturikveld.no/arrangementer/kristiansand",
+    "source": "Kultur i kveld - Kristiansand",
+    "sources": [
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
+      }
+    ]
+  },
+  {
+    "id": "merged-66fdbf963419",
+    "title": "Trond & Mando fra Mandal // Vaktbua",
+    "date": "2026-12-27",
+    "time": "20:00",
+    "venue": "Vaktbua",
+    "area": "Kristiansand",
+    "category": [
+      "concert"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Konsert: Trond & Mando fra Mandal // Vaktbua pÃ¥ Vaktbua i Kristiansand. Det er mange artister som synger jula inn, men disse to tar ansvar for Ã¥ rappe den ut. GjÃ¸r deg klar for en livlig og basstung romjulsfest! Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
+    "url": "https://kulturikveld.no/arrangementer/kristiansand",
+    "source": "Kultur i kveld - Kristiansand",
+    "sources": [
       {
         "name": "Kultur i kveld - Kristiansand",
         "url": "https://kulturikveld.no/arrangementer/kristiansand"
@@ -715,6 +601,28 @@
     ]
   },
   {
+    "id": "merged-bbb6984d1f4f",
+    "title": "NyttÃ¥rskonserten 2027 - med Kristiansand Symfoniorkester",
+    "date": "2027-01-07",
+    "time": "19:30",
+    "venue": "Kilden",
+    "area": "Kristiansand",
+    "category": [
+      "concert"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Konsert: NyttÃ¥rskonserten 2027 - med Kristiansand Symfoniorkester pÃ¥ Kilden i Kristiansand. Dirigent: Gergely Madaras Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
+    "url": "https://kulturikveld.no/arrangementer/kristiansand",
+    "source": "Kultur i kveld - Kristiansand",
+    "sources": [
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
+      }
+    ]
+  },
+  {
     "id": "merged-947be4e3770e",
     "title": "Nyttårskonserten 2027",
     "date": "2027-01-07",
@@ -777,6 +685,28 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "bakgardenbar.no"
+      }
+    ]
+  },
+  {
+    "id": "merged-8f48af72dbfb",
+    "title": "NyttÃ¥rskonserten 2027 - med Kristiansand Symfoniorkester",
+    "date": "2027-01-08",
+    "time": "19:30",
+    "venue": "Kilden",
+    "area": "Kristiansand",
+    "category": [
+      "concert"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Konsert: NyttÃ¥rskonserten 2027 - med Kristiansand Symfoniorkester pÃ¥ Kilden i Kristiansand. Dirigent: Gergely Madaras Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
+    "url": "https://kulturikveld.no/arrangementer/kristiansand",
+    "source": "Kultur i kveld - Kristiansand",
+    "sources": [
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -891,6 +821,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "singeleventersorlandet.no"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -3806,6 +3740,29 @@
     ]
   },
   {
+    "id": "merged-eeee29abdcb0",
+    "title": "The High Kings - The Power of the People",
+    "date": "2027-04-16",
+    "time": "20:00",
+    "venue": "Kilden teater og konserthus Konsertsalen",
+    "area": "Kristiansand",
+    "category": [
+      "concert",
+      "show"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Etter det største kapittelet i bandets bemerkelsesverdige karriere til nå, er The High Kings stolte av å kunne annonsere sin splitter nye turné for 2027, The Power of the People. Annonseringen kommer etter en ekstraordinær periode med suksess, hvor bandet har gjennomført sin største verdensturné noensinne, med en utsolgt turné i Australia som avslutning. Dette har befestet deres posisjon som et av Irlands mest suksessrike og internasjonalt anerkjente folkband. Interessen rundt The High Kings fortsetter å vokse i et tempo uten sidestykke, og beviser at folkemusikken ikke bare lever i beste velgående, men også blomstrer på en global scene. De siste to årene har The High Kings nådd nye høyder. Bandet har oppnådd millioner av strømminger hver uke, spilt for utsolgte saler over hele Irland, Storbritannia, Nord-Amerika, Europa og Australia, og introdusert en ny generasjon fans for den rike tradisjonen innen irsk folkemusikk. Musikken deres har krysset landegrenser, samtidig som den har beholdt sine sterke røtter i irsk historiefortelling og kulturarv. Deres nyeste singel, The Irish Roar, har blitt en enorm suksesshistorie i seg selv. Låten har overgått alle tidligere strømmerekorder bandet har satt, passert én million strømminger og én million videovisninger på rekordtid, og fortsetter å vokse dag for dag. Dette understreker den helt spesielle forbindelsen The High Kings har skapt med publikum over hele verden. Som globale ambassadører for irsk folkemusikk har The High Kings stadig fornyet og videreutviklet sjangeren ved å kombinere tidløse tradisjoner med moderne energi. Deres nylige bidrag til soundtracket til den globale kinosuksessen Sinners, som satte publikumsrekorder, samt medvirkningen i Disneys Only Murders in the Building, har ytterligere utvidet rekkevidden deres og introdusert musikken for et stadig større publikum. Nå vender The High Kings hjem med The Power of the People for å feire musikken, historiene og fellesskapsfølelsen som har preget reisen deres. Dette er mer enn en konsertturné. Det er en hyllest til fellesskap, samhold, motstandskraft og den vedvarende kraften irsk musikk har til å bringe mennesker sammen. Om den nye turnéen sier The High Kings: «I bunn og grunn handler denne turnéen om menneskene som har støttet oss hele veien. Musikken representerer folkets kraft, og ingenting er sterkere enn menneskets ånd. Når tusenvis av stemmer synger som én, skjer det noe helt spesielt. Én stemme. Ett enormt irsk brøl. Det er … The Power of the People.» The High Kings blir ofte omtalt som et av de mest spennende livebandene innen folkemusikken. De fortsetter å flytte grenser, samtidig som de hedrer tradisjonene som har formet dem. Med storslåtte harmonier, smittende energi og et enestående repertoar lover The Power of the People Tour å bli bandets mest ambisiøse og uforglemmelige turné til nå.",
+    "url": "https://kvadraturen.no/kalender/hendelse?id=1767922",
+    "source": "Kvadraturen - Hva skjer i Kristiansand",
+    "sources": [
+      {
+        "name": "Kvadraturen - Hva skjer i Kristiansand",
+        "url": "https://kvadraturen.no/kalender/hendelse?id=1767922"
+      }
+    ]
+  },
+  {
     "id": "merged-e44ddcf4c617",
     "title": "Beat the Drum – The Runrig Experience (UK)",
     "date": "2027-04-17",
@@ -6017,22 +5974,27 @@
     ]
   },
   {
-    "id": "merged-097e1c686618",
-    "title": "IN MEMORY OF ELVIS GOSPEL MED PAAL FLAATA, BAND OG KOR",
+    "id": "merged-25974714e7ce",
+    "title": "Paal Flaata @ Kristiansand Domkirke",
     "date": "2027-11-12",
-    "time": "",
+    "time": "19:00",
     "venue": "Kristiansand Domkirke",
-    "area": "Kristiansand S",
+    "area": "Kristiansand",
     "category": [
+      "culture",
       "concert",
       "show"
     ],
     "family": false,
     "price": "",
     "description": "IN MEMORY OF ELVIS GOSPEL MED PAAL FLAATA, BAND OG KOR En konsertopplevelse som treffer rett i sjelen. Dette er ikke bare en konsert. Det er en opplevelse. En musikalsk reise inn i hjertet til Elvis Presley – der tro, kraft og følelser smelter sammen i musikken som sto ham aller nærmest. Bak rockeikonet skjulte det seg en artist med en dyp kjærlighet til gospel. Det var her Elvis fant trøst og styrke – og det var denne musikken som ga ham tre Grammy-priser. Nå løftes denne arven frem i en storslått forestilling som kombinerer de mektigste gospelklassikerne med udødelige sanger som «Bridge Over Troubled Water», «How Great Thou Art» og «An American Trilogy». På scenen står et ensemble i ypperste klasse: Den enestående Paal Flaata – en artist med over 25 års platekarriere – har en stemme som har blitt beskrevet som noe helt utenom det vanlige. Etter å ha frontet det kritikerroste bandet Midnight Choir og vunnet Spellemannspris for «Amsterdam Stranded», har Flaata etablert seg som en av Norges mest respekterte og turnerende soloartister, med hele 10 albumutgivelser bak seg – akkompagnert av et stjernelag av musikere, ledet av pianist og produsent Gøran Grini. Ved hans side står et lokalt kor Dette er konserten som fyller rommet med gåsehud, tårer og stående applaus. Med over 200 konserter og nærmere 100 000 publikummere rørt til det innerste, bygger årets turné videre på suksessen fra tidligere kritikerroste produksjoner. Publikum vender tilbake – ikke bare for musikken, men for følelsen. For dette handler ikke bare om å høre Elvis. Dette er kvelden du tar med deg – lenge etter siste tone har stilnet. Arrangementstidspunkt/konsertstart : 19:00 Dørene åpner : 30 min før Varighet : 90 min Servering : Ingen servering Aldersgrense : Ingen aldersgrense Ledsager : Ledsager gratis med billett, begrenset antall Rullestol : Ja Parkeringsmuligheter : Ja",
-    "url": "https://www.ticketmaster.no/event/1443187608?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
+    "url": "https://www.songkick.com/concerts/43558607-paal-flaata-at-kristiansand-domkirke?utm_medium=organic&utm_source=microformat",
+    "source": "Songkick Kristiansand",
     "sources": [
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43558607-paal-flaata-at-kristiansand-domkirke?utm_medium=organic&utm_source=microformat"
+      },
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://www.ticketmaster.no/event/1443187608?language=no-no&track=DiscoveryAPI&camefrom=TM-INTL-NO-VisitKristiansand&subchannel_id=1"
