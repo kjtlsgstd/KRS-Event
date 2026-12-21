@@ -1,99 +1,24 @@
 [
   {
-    "id": "merged-dd80249a20cf",
-    "title": "Falle til ro – ein julekonsert med Eva Weel Skram",
-    "date": "2026-12-20",
-    "time": "19:00",
-    "venue": "Kilden teater og konserthus Konsertsalen",
-    "area": "Kristiansand",
-    "category": [
-      "concert",
-      "culture"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Falle til ro – ein julekonsert med Eva Weel Skram Dei siste åra har Eva Weel Skram starta ein kjærkomen tradisjon med å spele julekonsertar, med alle sine julefavorittar i bagasjen. Snart 10 år har gått sidan Eva slapp sin første julelåt, og alle som har opplevd ein av hennar julekonsertar kan skrive under på at Eva og hennar musikalske kumpanar, meistrar å flette saman tradisjonsrike julesongar med storslagne julehits på ein dynamisk, underhaldande og stemningsfull måte. Ein av Evas første låtar med norsk tekst var «Selmas Sang», som var temalåten til NRK-serien «Snøfall». Songen har for lengst fått innpass i lista over nye norske juleklassikarar, og har etter kvart fått følgje av «Falle til ro» som ho skreiv til Netflix-suksessen «Hjem til jul». Eva har gong på gong også bevist at ho er ein meister på å tolke andre sine låtar, som songane «Nå tennes tusen julelys» og «Romjulsdrøm». Eva sin innspilling av juleklassikaren \"Have Yourself A Merry Little Christmas\" har fått nytt liv som \"Tid med mjuke pakkar\", med nyskrevet, norsk tekst av Trygve Skaug. Her er det duka for ein kveld med smittande humør og musikalske perler på ei snor. Velkommen til julekonsert!",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1668139",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1668139"
-      },
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      },
-      {
-        "name": "Songkick Kristiansand",
-        "url": "https://www.songkick.com/concerts/43106220-eva-weel-skram-at-kilden-performing-arts-centre?utm_medium=organic&utm_source=microformat"
-      }
-    ]
-  },
-  {
-    "id": "merged-589619b3c4e7",
-    "title": "NÃ¸tteknekkeren",
-    "date": "2026-12-20",
-    "time": "17:00",
-    "venue": "Teateret",
-    "area": "Kristiansand",
-    "category": [
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Annet: NÃ¸tteknekkeren pÃ¥ Teateret i Kristiansand. Â«NÃ¸tteknekkeren: Symphony of LightsÂ» er sesongens store hÃ¸ydepunkt. Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
-    "sources": [
-      {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
-      }
-    ]
-  },
-  {
-    "id": "merged-aa7a37f15f76",
-    "title": "Nøtteknekkeren",
-    "date": "2026-12-20",
-    "time": "16:00",
-    "venue": "Teateret Hovedscenen",
-    "area": "Kristiansand S",
-    "category": [
-      "show"
-    ],
-    "family": false,
-    "price": "",
-    "description": "«Nøtteknekkeren: Symphony of Lights» er sesongens store høydepunkt. Tchaikovskys berømte musikk åpner døren til en helt nytolket verden, der lysende kostymer og dansere i verdensklasse forvandler den klassiske historien til en fengslende visuell opplevelse. Dette er mer enn en forestilling – det er en total opplevelse av et eventyr om forvandling og magi, fortalt gjennom lys, bevegelse og musikk. Hver scene utfolder seg som et levende kunstverk, der juletradisjon møter moderne og spektakulær scenografi. Opplev Nøtteknekkeren i et helt nytt lys – en legende gjenfødt med blendende sceneshow og sterke følelser. Billetter er nå i salg – sikre deg de beste plassene allerede nå.",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1726540",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1726540"
-      }
-    ]
-  },
-  {
-    "id": "merged-0abc00404c65",
+    "id": "merged-c2d071229310",
     "title": "Soulful Førjul på Teateret",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "time": "20:00",
-    "venue": "Teateret",
-    "area": "Kristiansand S",
+    "venue": "Teateret Biscenen",
+    "area": "Kristiansand",
     "category": [
       "concert",
       "show"
     ],
     "family": false,
     "price": "",
-    "description": "I kjent tradisjon blir det groovy og dansbar førjulsstemning på Teateret med Soulful Community. En kveld spekket med sjelfulle julelåter og et knippe av funky dansbare sanger av høy kvalitet. En groovy kveld man ikke vil gå glipp av. 20. og 21.desember kl 20.00 på Teateret! Dette er gjengen i Soulful Community: Vokal Aase Helene Røinaas Aabel Preben Jensen Martin Mølsæter Elise Tverrli Lervik Band Kjetil Høyer Jonassen Thomas Fagervik Rune Mørland Per Erik Olsen Erik Dale Special guest: Trygve Rypestøl",
-    "url": "teateret.no",
+    "description": "I kjent tradisjon blir det groovy og dansbar førjulsstemning på Teateret med Soulful Community. En kveld spekket med sjelfulle julelåter og et knippe av funky dansbare sanger av høy kvalitet. En groovy kveld man ikke vil gå glipp av. 20. og 21.desember kl 20.00 på Teateret! Dette er gjengen i Soulful Community: Vokal Aase Helene Røinaas Aabel Preben Jensen Martin Mølsæter Elise Tverrli Lervik Band Kjetil Høyer Jonassen Thomas Fagervik Rune Mørland Per Erik Olsen Erik Dale",
+    "url": "https://kvadraturen.no/kalender/hendelse?id=1758555",
     "source": "Kvadraturen - Hva skjer i Kristiansand",
     "sources": [
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "teateret.no"
+        "url": "https://kvadraturen.no/kalender/hendelse?id=1758555"
       },
       {
         "name": "Kultur i kveld - Kristiansand",
@@ -102,25 +27,26 @@
     ]
   },
   {
-    "id": "merged-29c140cc3335",
-    "title": "Soulful FÃ¸rjul pÃ¥ Teateret - 21.Desember",
+    "id": "merged-6405e1c312fb",
+    "title": "Tre konger kom fra Østerland // Gjøvik kirke",
     "date": "2026-12-21",
-    "time": "21:00",
-    "venue": "Teateret",
+    "time": "20:00",
+    "venue": "Gjøvik kirke",
     "area": "Kristiansand",
     "category": [
       "concert",
+      "festival",
       "show"
     ],
     "family": false,
     "price": "",
-    "description": "Konsert: Soulful FÃ¸rjul pÃ¥ Teateret - 21.Desember pÃ¥ Teateret i Kristiansand. I kjent tradisjon blir det groovy og dansbar fÃ¸rjulsstemning pÃ¥ Teateret med Soulful Community. En kveld spekket med sjelfulle julelÃ¥ter og et knippe av funky dansbare sanger av hÃ¸y kvalitet. En groovy kveld man ikke vil gÃ¥ glipp av. Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
-    "url": "https://kulturikveld.no/arrangementer/kristiansand",
-    "source": "Kultur i kveld - Kristiansand",
+    "description": "Ensemble Rex inviterer til sin tradisjonelle julekonsert \"Tre konger kom fra Østerland\" i Gjøvik kirke. Foruten noen av landets beste unge herrestemmer, har vi med oss tubaist August Schieldrop, pianist og organist Harald Ramm Haugland og dirigent Marit Tøndel Bodsberg, som alle vil gjøre sitt ytterste for å gi deg den helt riktige julestemningen! OM ENSEMBLE REX Ensemble Rex ble startet høsten 2020 som et nytt kor av profesjonelt kaliber. Korets medlemmer består i stor grad av sangere under utdanning ved de ulike institusjonene i Norge, som er i ferd med å ta steget til å bli profesjonelle sangere. Koret ønsker å holde i hevd en rik tradisjon av både norsk og internasjonal mannskormusikk, og samtidig være en arena hvor man kan synge sammen med andre og utvikle sin musikalitet. OM DIRIGENTEN Marit Tøndel Bodsberg er en av Norges ledende kordirigenter. Hun dirigerer Kilden Vokalensemble, Den Norske Studentersangforening og Kvindelige Studenters Sangforening, og underviser i dirigering på Norges Musikkhøgskole. Hun er selv utdannet på NMH, og har siden jobbet med Det Norske Solistkor, Ensemble Ylajali, Oslo Kammerkor m.fl. Det er første gang Bodsberg dirigerer Ensemble Rex. OM MUSIKERNE August Schieldrop er en ung tuba-solist fra Norge, kjent for sitt uttrykksfulle spill og sin fløyelsmyke klang. Han arbeider hovedsakelig som solist og kammermusiker, og er dedikert til sitt motto: Å vise verden at tubaen kan synge. Han har opptrådt som solist med flere av de ledende orkestrene i Norden, blant annet Oslo-Filharmonien, Gävle Symfoniorkester og Kringkastingsorkestret. August er også en fast deltaker ved flere av de fremste kammermusikkfestivalene i Norden. August var også med da Ensemble Rex fremførte Mendelssohns Antigone i mars 2026. Harald Ramm Haugland (f. 2001) er enn så lenge en ung og spenstig frilans pianist og komponist, med en smittende energi og et egenartet musikalsk uttrykk. Han er en allsidig musiker med en bred kunnskaps- og erfaringsbase innen ulike sjangre: klassisk, barokk (cembalo), jazz, rock, kirkemusikk (orgel), samtidsmusikk, opera, musikkteater og improvisasjon. Denne allsidigheten holder ham engasjert i en rekke spennende prosjekter – fra klassiske konserter til improvisert opera og partyband, og alt derimellom. De siste årene har han vært aktiv med over 80 opptredener årlig. Harald var med på Ensemble Rex' Kjerulf-konsert på Bogstad Gård i august 2026.",
+    "url": "https://ensemblerex.ticketco.events/no/nb/e/tre_konger_kom_fra_osterland__gjovik_kirke",
+    "source": "TicketCo Norge",
     "sources": [
       {
-        "name": "Kultur i kveld - Kristiansand",
-        "url": "https://kulturikveld.no/arrangementer/kristiansand"
+        "name": "TicketCo Norge",
+        "url": "https://ensemblerex.ticketco.events/no/nb/e/tre_konger_kom_fra_osterland__gjovik_kirke"
       }
     ]
   },
@@ -258,6 +184,30 @@
       {
         "name": "Tikkio",
         "url": "https://tikkio.com/events/67728-musikbingo-romjuls"
+      }
+    ]
+  },
+  {
+    "id": "merged-8724bb297ce6",
+    "title": "Mörkekraft + Fossjordet / Headbangers Christmas Ball",
+    "date": "2026-12-26",
+    "time": "19:30",
+    "venue": "Kulturhuset Backes",
+    "area": "Farsund",
+    "category": [
+      "concert",
+      "food",
+      "show"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Headbangers Christmas Ball 2026 – Mörkekraft + Fossjordet Vi gjentar fjorårets romjulskonsert og inviterer til Headbangers Christmas Ball på Kulturhuset Backes i Farsund lørdag 26. desember! I år har Mörkekraft med seg Fossjordet, og vi byr på en kveld med lokal livemusikk, tunge riff, visepønk og god stemning. Ta en pause fra julematen og bli med på en skikkelig rockekveld 2. juledag! MÖRKEKRAFT «En meget lovende debutplate. Jeg håper de får spilt dette materialet live, det fortjener de.» – Anders Oddsberg, Scream Magazine Mörkekraft blander rock, stoner og psykedelisk heavy rock til en kraftfull kombinasjon av tunge riff, atmosfæriske melodier og rett-fram energi. Debutalbumet Fragments ble sluppet 8. mai 2026 via Octopus Rising / Argonauta Records, og har høstet gode kritikker fra både inn- og utland. Albumet nådde en 17. plass på den internasjonale Doom Charts i mai og har fått omtale i blant annet Scream Magazine, The Obelisk, Stoner HiVe og The Doomed & Stoned Show. Siden fjorårets romjulskonsert har bandet spilt på flere scener rundt om i landet, blant annet Kristiansand Fuzzfest og Vaterland i Oslo. Nå er trioen tilbake på hjemmebane med låter fra debutalbumet og mer til. www.morkekraft.com https://www.youtube.com/watch?v=OghSeyHFUvM FOSSJORDET Med konsekvent maktkritikk og åtte bein plantet i humanismen, fremfører Fossjordet lett politisk rock på egen dialekt. Bandets \"protestviser\" om smått og stort er smidd med nikk til inspirasjonskildene Jokke, Raga og Pelle Parafins Bøljeband. Fossjordet har spilt en rekke konserter, sist på Vanse Pønk Fest sommeren 2026. Nå står de klare for å innta scenen på Backes når det igjen inviteres til Headbangers Christmas Ball – det andre i historien! https://www.youtube.com/watch?v=KhxYjYC7U-M&list=RDKhxYjYC7U-M&start_radio=1 Praktisk info Mörkekraft står som arrangør og jobber med å få på plass skjenkebevilling. Mer informasjon kommer så snart dette er avklart.",
+    "url": "https://tikkio.com/events/68022-morkekraft-fossjordet-headbangers-christmall-ball",
+    "source": "Tikkio",
+    "sources": [
+      {
+        "name": "Tikkio",
+        "url": "https://tikkio.com/events/68022-morkekraft-fossjordet-headbangers-christmall-ball"
       }
     ]
   },
@@ -857,6 +807,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1735870"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -899,13 +853,17 @@
     ],
     "family": false,
     "price": "",
-    "description": "KrsImpro stiller med improvisatører som er klare for å skape en once-in-a-lifetime forestilling. Vi byr på god stemning, tull og tøys. Ta med deg en venn eller ti, dette kan blir gøy.",
+    "description": "Humor: ImproTorsdag - pÃ¥ Teateret pÃ¥ Teateret i Kristiansand. KrsImpro stiller med improvisatÃ¸rer som er klare for Ã¥ skape en once-in-a-lifetime forestilling. Vi byr pÃ¥ god stemning, tull og tÃ¸ys. Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
     "url": "https://kvadraturen.no/kalender/hendelse?id=1691418",
     "source": "Kvadraturen - Hva skjer i Kristiansand",
     "sources": [
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1691418"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -928,6 +886,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1733334"
+      },
+      {
+        "name": "Kultur i kveld - Kristiansand",
+        "url": "https://kulturikveld.no/arrangementer/kristiansand"
       }
     ]
   },
@@ -6019,7 +5981,8 @@
     "venue": "Kilden teater og konserthus Konsertsalen",
     "area": "Kristiansand S",
     "category": [
-      "concert"
+      "concert",
+      "show"
     ],
     "family": false,
     "price": "",
@@ -6030,6 +5993,10 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "https://kvadraturen.no/kalender/hendelse?id=1767436"
+      },
+      {
+        "name": "Songkick Kristiansand",
+        "url": "https://www.songkick.com/concerts/43581480-eva-weel-skram-at-kilden-teater-and-konserthus?utm_medium=organic&utm_source=microformat"
       }
     ]
   },
