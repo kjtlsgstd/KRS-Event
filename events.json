@@ -274,17 +274,22 @@
     "venue": "Vaktbua",
     "area": "Kristiansand",
     "category": [
-      "concert"
+      "concert",
+      "show"
     ],
     "family": false,
     "price": "",
-    "description": "Konsert: Trond & Mando fra Mandal // Vaktbua pÃ¥ Vaktbua i Kristiansand. Det er mange artister som synger jula inn, men disse to tar ansvar for Ã¥ rappe den ut. GjÃ¸r deg klar for en livlig og basstung romjulsfest! Direkte eventlenke fra kilden svarte 404, så lenken går til kildeoversikten.",
+    "description": "Det er mange artister som synger jula inn, men disse to tar ansvar for å rappe den ut. Gjør deg klar for en livlig og basstung romjulsfest! Trond (også kalt Pulemann/Julemann) fra Holum har de siste årene markert seg på scener rundt om i landet med låter som Tar An A, Ring 3 og Ligge Hele Tia - og ikke minst flere julelåter. Mando fra Mandal lager kompromissløse riddims et sted mellom reggae og hiphop, med dype basser og blaude konsonanter fra en oppvekst i havgapet. Dører: kl 19:00 Konsert start: k 21:00 Billetter: kr 250,- standard / student kr 200,- på Tikkio til kl. 19, deretter i døra (+30kr). ID: 18 åR",
     "url": "https://kulturikveld.no/arrangementer/kristiansand",
     "source": "Kultur i kveld - Kristiansand",
     "sources": [
       {
         "name": "Kultur i kveld - Kristiansand",
         "url": "https://kulturikveld.no/arrangementer/kristiansand"
+      },
+      {
+        "name": "Tikkio",
+        "url": "https://tikkio.com/events/67994-trond-mando-fra-mandal-vaktbua"
       }
     ]
   },
