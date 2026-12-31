@@ -1,49 +1,5 @@
 [
   {
-    "id": "merged-ac4abe2e6b71",
-    "title": "Baldrian og Musa",
-    "date": "2026-12-30",
-    "time": "13:30",
-    "venue": "Teateret Intimscenen",
-    "area": "Kristiansand",
-    "category": [
-      "culture"
-    ],
-    "family": false,
-    "price": "",
-    "description": "Kakemann Dukkemann Kakemenn er viktig for Baldrian og Musa like før jul. Kakemenn kan komme fra så mange slags plasser - og sannelig kan de ikke forsvinne på de utroligste steder. Bakeren vil i alle fall ha sine kakemenn for seg selv. Baking er ingen enkel sak,og når ting begynner å gå galt, får det følger også for andre juleforberedelser. Selve Julen henger i en tynn tråd hos Baldrian og Musa. Men når det kommer til stykket – hva er det viktigste i julen ? Musa vet svaret – for finnes det noe mer fantastisk å gi bort enn seg selv ? ...",
-    "url": "https://kvadraturen.no/kalender/hendelse?id=1740043",
-    "source": "Kvadraturen - Hva skjer i Kristiansand",
-    "sources": [
-      {
-        "name": "Kvadraturen - Hva skjer i Kristiansand",
-        "url": "https://kvadraturen.no/kalender/hendelse?id=1740043"
-      }
-    ]
-  },
-  {
-    "id": "merged-941983fe342a",
-    "title": "Jørgen Nordeng Trio",
-    "date": "2026-12-30",
-    "time": "19:00",
-    "venue": "Slipen Scene",
-    "area": "Kristiansand",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "I fjor debuterte Jørgen «Joddski» Nordeng som visesanger, etter å ha egenhendig banet vei for nordnorsk hiphop siden Tungtvann-dagene. Albumet «Kjærlighetsspråk» fikk enorme kritikker, blant annet terningkast 5 fra Musikknyheter, Klassekampen, Avisa Nordland, Dagsavisen og et knippe til. Fjorårets lansering startet på lille Skjerstad, før singelen «Heilt Heil» ble lansert på Lerkendal med Violet Road som backingband. Jørgen reiste så rundt fra Kristiansand til Harstad og spilte for folk. Noen av disse med fullt band, andre i tospann med rock god Torgeir Waldemar. Jørgen Nordeng er nå klar for en liten runde på veien med en ny, nedstrippet versjon av bandet. Tarjei Nordeng på gitarer og Olav Nygaard på kontrabass/bass og kor har vært med i Nordeng-prosjektet helt siden starten, og det er de som står for brorparten av strengene du hører på «Kjærlighetsspråk». Dette blir en intim og nær session hvor låtene kles av i all sin prakt, og du får en rekke Nordeng-originaler krydret med et par coverlåter fra folk som Terje Nilsen, Ingeborg Oktober og KM Myrland",
-    "url": "https://tikkio.com/events/67052-jorgen-nordeng-trio",
-    "source": "Tikkio",
-    "sources": [
-      {
-        "name": "Tikkio",
-        "url": "https://tikkio.com/events/67052-jorgen-nordeng-trio"
-      }
-    ]
-  },
-  {
     "id": "merged-b67d58aa2f18",
     "title": "Den store nyttårsfesten!",
     "date": "2026-12-31",
@@ -289,6 +245,28 @@
       {
         "name": "Kvadraturen - Hva skjer i Kristiansand",
         "url": "kunstsilo.no"
+      }
+    ]
+  },
+  {
+    "id": "merged-f0737cab9000",
+    "title": "Eyolf Dale trio",
+    "date": "2027-01-13",
+    "time": "19:30",
+    "venue": "Hos Naboen",
+    "area": "Kristiansand S",
+    "category": [
+      "concert"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Godt nyttår alle jazzvesener! Sørnorsk Jazzsenter sender oss denne raketten av en konsert nå på nyåret! Eyolf Dale er en av de mest markante pianistene i sin generasjon innen norsk og europeisk jazz. Med et uttrykk som forener nordisk klangfølsomhet, melodisk styrke og rytmisk overskudd, har han etablert seg som en komponist og bandleder med en tydelig og personlig signatur. I Eyolf Dale trio får han følge av to av Norges mest profilerte og innflytelsesrike musikere: trommeslager Audun Kleive og bassist Per Zanussi. Sammen skaper de et kraftfullt og raffinert triouttrykk der åpen improvisasjon, dynamisk samspill og sterke komposisjoner står i sentrum. Audun Kleives særegne og klangbevisste trommespill tilfører musikken både nerve og rom, mens Per Zanussis fleksible og melodiske basslinjer gir trioen et solid og samtidig bevegelig fundament. I møte med Dales komposisjoner oppstår et levende og organisk samspill – preget av lyttende kommunikasjon, energi og kunstnerisk mot. På denne turneen presenterer trioen musikk fra sitt femte album, «Room», som slippes vinteren 2027. «Room» er skapt i ett og samme rom, og musikken er komponert, øvd inn og spilt inn i Dales nybygde hagestudio. Rommet er lite, og opptaket er gjort med hovedsakelig én stereomikrofon, slik at trioens samspill høres uten omveier. Møtet med selve rommet ble en del av det kreative arbeidet. Tittelen peker også innover: \"Et rom kan være det vi alle bærer på, det vi finner når støyen stilner. «Det har ingen vinduer, men er opplyst likevel,» sier Dale. «Noen dager er vi i det uten å merke det, og noen dager leter vi etter døren. Musikken kan være en vei inn.» Repertoaret spenner fra det lyriske og ettertenksomme til det eksplosive og rytmisk drivende. Trioen balanserer det intime med det ekspansive, og skaper konserter som både berører og utfordrer publikum. En konsert med Audun, Per og Eyolf gir publikum en sjelden mulighet til å oppleve tre sterke musikalske personligheter i tett og inspirert samspill. Dette er moderne norsk jazz på sitt mest uttrykksfulle og vitale – en konsertopplevelse med både dybde, intensitet og varme! Besetning: Eyolf Dale – piano Audun Kleive – trommer Per Zanussi - bass",
+    "url": "https://tikkio.com/events/68290",
+    "source": "Kvadraturen - Hva skjer i Kristiansand",
+    "sources": [
+      {
+        "name": "Kvadraturen - Hva skjer i Kristiansand",
+        "url": "https://tikkio.com/events/68290"
       }
     ]
   },
