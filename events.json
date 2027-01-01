@@ -1,27 +1,5 @@
 [
   {
-    "id": "merged-b67d58aa2f18",
-    "title": "Den store nyttårsfesten!",
-    "date": "2026-12-31",
-    "time": "21:00",
-    "venue": "All Inn Kristiansand",
-    "area": "Kristiansand",
-    "category": [
-      "concert"
-    ],
-    "family": false,
-    "price": "",
-    "description": "🎆🔥 DEN STORE NYTTÅRSFESTEN! 🔥🎆 🥂 Nytt år, nye muligheter og en FEST du ikke vil gå glipp av! 🎧 DJ sørger for fullt trøkk og topp stemning på årets siste fest! 🍾💃🕺 🚪 Åpner kl. 21:00 🎧 DJ fra kl. 23:00 🔞 ID: 18 år 🎉 Ta med vennegjengen og bli med på en fantastisk avslutning på året! 🔥 VI SEES PÅ DANSEGULVET! 🔥",
-    "url": "https://tikkio.com/events/68133-den-store-nyttarsfesten",
-    "source": "Tikkio",
-    "sources": [
-      {
-        "name": "Tikkio",
-        "url": "https://tikkio.com/events/68133-den-store-nyttarsfesten"
-      }
-    ]
-  },
-  {
     "id": "merged-8527047b9729",
     "title": "Medlemskap 2027",
     "date": "2027-01-01",
@@ -40,6 +18,30 @@
       {
         "name": "Tikkio",
         "url": "https://tikkio.com/events/68265-medlamsskap-2027"
+      }
+    ]
+  },
+  {
+    "id": "merged-abf44b5f4c32",
+    "title": "Emma Remine – \"Cohen på norsk\"",
+    "date": "2027-01-02",
+    "time": "22:00",
+    "venue": "Herr Nilsen",
+    "area": "Kristiansand",
+    "category": [
+      "concert",
+      "food",
+      "show"
+    ],
+    "family": false,
+    "price": "",
+    "description": "Leonard Cohen var kjent for lavmælte, kanskje litt dystre låter. Tekstene er innholdsrike, gjerne med metaforer og poetiske vendinger. Emma Remine og hennes band har valgt å lage egne musikalske tolkninger av musikken for å understreke tekstens innhold. Man vil derfor som publikum oppleve Cohens musikk på en helt ny måte. Det spenner stort fra sart og lavmælt til dramatisk, kraftfull og sint. Geir Grandes storslåtte gitarsoler fargelegger det hele på en helt egen måte. Bandet har hatt godt publikumoppmøte på de 24 konsertene de til nå har hatt siden oppstart i 2019. Bl.a. Litteraturhuset i Bergen, Ogna Scene, Teateret i Kristiansand, Spor 5 i Stavanger. Emma Remine Reisvaag Sunde kommer fra Farsund. Hun har opptrådd med jazz og klassisk sang i flere år. Siste årene har hun jobbet vel så mye med andre sjangre, som country, pop og rock og alt dette tar hun med seg inn på scenen i dette prosjektet. Geir Bjørknes Grande er freelancegitarist og er bosatt i Grimstad. Han er en allroundgitarist med en forkjærlighet for buldrende og heftige gitarsoler, så vel som sarte og melankolske linjer. Han spilte på Silje Torsøes debutalbum \"Closer\" og spiller i salmebandet Österhuus, foruten i ulike konstellasjoner av coverband. Kjell Martin Sirnes fra Flekkefjord, nå bosatt på Lista, er frilans trommeslager/perkusjonist. Utover forskjellige jazzkonstellasjoner, har han de siste ti år spilt fast med Myrull og med Joe Rusi. I 2020 ga han ut plata Ashes & Glow sammen med Torbjørn Dyrud og Mats Eilertsen - og i 2024 kom en ny utgivelse med samme trioen og Tore Brunborg på saksofon. Ole Kelly Kvamme fra Arendal er bassist i Cohen på Norsk. Han er en allsidig og meget dyktig bassist, som har spilt for og med en rekke artister, både i studio og live. Arne Marthinsen kommer også fra Farsund. Han er pianist. Han dirigerer flere kor og har komponert musikk til lokale teateroppsetninger. Han er sentral i revyforestillinger på Farsund kino og spiller i flere band. Alle 5 setter de sine preg på Cohens låter. Resultatet blir en variert og spennende konsert.\"",
+    "url": "https://herrnilsen.ticketco.events/no/en/e/emma_remine__cohen_paa_norsk_2027",
+    "source": "TicketCo Norge",
+    "sources": [
+      {
+        "name": "TicketCo Norge",
+        "url": "https://herrnilsen.ticketco.events/no/en/e/emma_remine__cohen_paa_norsk_2027"
       }
     ]
   },
